@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { CaseStudy, Language } from "../data/caseStudies";
+import { imageForLanguage, type CaseStudy, type Language } from "../data/caseStudies";
 import { projectGallery } from "../data/projectGallery";
 
 type Props = { caseStudy: CaseStudy; language: Language; onClose: () => void; minimized: boolean; onMinimize: () => void };
@@ -18,6 +18,7 @@ export function CaseStudyDialog({
   const [openDecisions, setOpenDecisions] = useState<string[]>([]);
   const gallery = projectGallery[project.slug] ?? [];
   const view = gallery[selected];
+  const galleryImage = view ? imageForLanguage(view.image, language) : undefined;
 
   useEffect(() => {
     if (minimized) return;
@@ -106,7 +107,7 @@ export function CaseStudyDialog({
               {gallery.map((item, index) => (
                 <button
                   type="button"
-                  key={item.image}
+                  key={item.title.en}
                   onClick={() => setSelected(index)}
                   aria-pressed={selected === index}
                 >
@@ -118,7 +119,7 @@ export function CaseStudyDialog({
               <div className="case-gallery__chrome" aria-hidden="true"><span className="case-window-dots"><i /><i /><i /></span></div>
               <a
                 className="case-gallery__image"
-                href={view.image}
+                href={galleryImage}
                 target="_blank"
                 rel="noreferrer"
                 aria-label={
@@ -128,8 +129,8 @@ export function CaseStudyDialog({
                 }
               >
                 <img
-                  key={view.image}
-                  src={view.image}
+                  key={galleryImage}
+                  src={galleryImage}
                   alt={view.alt[language]}
                   width="1440"
                   height="900"

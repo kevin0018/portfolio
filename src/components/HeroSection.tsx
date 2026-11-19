@@ -42,7 +42,7 @@ export function HeroSection({ language, paused = false }: { language: Language; 
         <SketchArrow className="desk-intro__arrow" />
       </div>
       <a className="desk-window desk-window--wiki" href="#wikilol" aria-label={es ? "Explorar wikiLoL" : "Explore wikiLoL"}>
-        <BrowserPreview project="wikiLoL" image="wikilol/01-search.png" alt={es ? "Interfaz de wikiLoL: búsqueda de jugadores y archivo de campeones" : "wikiLoL interface: player search and champion archive"} />
+        <BrowserPreview project="wikiLoL" image={`wikilol/01-search-${language}.jpg`} alt={es ? "Interfaz de wikiLoL: búsqueda de jugadores y archivo de campeones" : "wikiLoL interface: player search and champion archive"} />
       </a>
       <div className="desk-note desk-note--wiki" aria-hidden="true"><span>wikiLoL</span><svg className="desk-sketch-arrow" viewBox="0 0 100 100" fill="none"><path d="M76 12C90 54 58 65 15 73M31 57 15 73l22 8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg></div>
       <a className="desk-window desk-window--travel" href="#blog-de-viajes" aria-label={es ? "Explorar Blog de Viajes" : "Explore Blog de Viajes"}>

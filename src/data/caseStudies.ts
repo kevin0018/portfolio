@@ -1,6 +1,16 @@
 export type Language = "es" | "en";
 
 type LocalizedText = Record<Language, string>;
+export type ImageSource = string | LocalizedText;
+
+export function imageForLanguage(source: ImageSource, language: Language): string {
+  return typeof source === "string" ? source : source[language];
+}
+
+export function wikiLolScreenshots(name: string): LocalizedText {
+  const folder = `${import.meta.env.BASE_URL}assets/images/wikilol`;
+  return { en: `${folder}/${name}-en.jpg`, es: `${folder}/${name}-es.jpg` };
+}
 
 export type CaseStudyStep = {
   id: string;
@@ -9,7 +19,7 @@ export type CaseStudyStep = {
   body: LocalizedText;
   evidence: LocalizedText;
   media?: {
-    src: string;
+    src: ImageSource;
     width: number;
     height: number;
     alt: LocalizedText;
@@ -23,7 +33,7 @@ export type CaseStudy = {
   name: string;
   descriptor: LocalizedText;
   summary: LocalizedText;
-  image: string;
+  image: ImageSource;
   imageAlt: LocalizedText;
   demoUrl?: string;
   videoUrl?: string;
@@ -46,7 +56,10 @@ export const wikiLolCaseStudy: CaseStudy = {
     es: "Una reconstrucción completa para consultar perfiles, comparar jugadores y explorar campeones sin exponer al navegador la complejidad de las APIs de Riot.",
     en: "A full rebuild for looking up profiles, comparing players, and exploring champions without exposing Riot API complexity to the browser.",
   },
-  image: `${import.meta.env.BASE_URL}assets/images/wikiLoL-preview.png`,
+  image: {
+    en: `${import.meta.env.BASE_URL}assets/images/wikiLoL-preview.png`,
+    es: `${import.meta.env.BASE_URL}assets/images/wikiLoL-preview-es.png`,
+  },
   imageAlt: {
     es: "Interfaz actual de wikiLoL inspirada en los archivos de Runeterra",
     en: "Current wikiLoL interface inspired by the archives of Runeterra",
@@ -75,9 +88,9 @@ export const wikiLolCaseStudy: CaseStudy = {
         en: "Bilingual UI with a persisted preference and shareable URLs.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/wikilol/01-search.png`,
-        width: 1583,
-        height: 954,
+        src: wikiLolScreenshots("01-search"),
+        width: 1265,
+        height: 820,
         alt: {
           es: "Portada de wikiLoL con el formulario de búsqueda por Riot ID y región",
           en: "wikiLoL home page with the Riot ID and region search form",
@@ -104,9 +117,9 @@ export const wikiLolCaseStudy: CaseStudy = {
         en: "@wikilol/contracts · shared DTOs and schemas.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/wikilol/02-champion-archive.png`,
-        width: 1578,
-        height: 1253,
+        src: wikiLolScreenshots("02-champion-archive"),
+        width: 1265,
+        height: 1252,
         alt: {
           es: "Archivo de campeones de wikiLoL con búsqueda, filtros por rol y fichas resumidas",
           en: "wikiLoL champion archive with search, role filters, and summary dossiers",
@@ -133,9 +146,9 @@ export const wikiLolCaseStudy: CaseStudy = {
         en: "Pragmatic CQRS · value objects for region and queue.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/wikilol/03-champion-detail.png`,
-        width: 1581,
-        height: 1255,
+        src: wikiLolScreenshots("03-champion-detail"),
+        width: 1265,
+        height: 1443,
         alt: {
           es: "Ficha de Ekko en wikiLoL con lore, roles y una galería de aspectos",
           en: "Ekko dossier in wikiLoL with lore, roles, and a skin gallery",
@@ -162,9 +175,9 @@ export const wikiLolCaseStudy: CaseStudy = {
         en: "Express BFF · asset proxy · version cache.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/wikilol/04-player-compare.png`,
-        width: 1570,
-        height: 1251,
+        src: wikiLolScreenshots("04-player-compare"),
+        width: 1265,
+        height: 1444,
         alt: {
           es: "Comparación de dos perfiles de League of Legends con rango, puntos y rendimiento",
           en: "Comparison of two League of Legends profiles with rank, league points, and performance",

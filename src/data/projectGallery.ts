@@ -1,18 +1,45 @@
-import type {Language} from "./caseStudies";
+import { wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
 
 type GalleryView = {
   title: Record<Language, string>;
   description: Record<Language, string>;
   alt: Record<Language, string>;
-  image: string;
+  image: ImageSource;
 };
 const asset = (path: string) => `${import.meta.env.BASE_URL}assets/images/${path}`;
 
 export const projectGallery: Record<string, GalleryView[]> = {
   wikilol: [
-    {title: {es: "Buscar jugadores", en: "Find players"}, description: {es: "Introduce un Riot ID y una región para consultar el perfil, los rangos y las maestrías de un jugador.", en: "Enter a Riot ID and region to look up a player’s profile, ranks, and champion masteries."}, alt: {es: "Búsqueda de jugadores en wikiLoL", en: "wikiLoL player search"}, image: asset("wikilol/01-search.png")},
-    {title: {es: "Explorar campeones", en: "Explore champions"}, description: {es: "Busca por nombre, filtra por rol y abre la ficha de un campeón para conocer su historia y explorar sus aspectos.", en: "Search by name, filter by role, and open a champion’s dossier to discover their story and skins."}, alt: {es: "Catálogo de campeones con filtros por rol", en: "Champion catalogue with role filters"}, image: asset("wikilol/02-champion-archive.png")},
-    {title: {es: "Comparar perfiles", en: "Compare profiles"}, description: {es: "Consulta dos jugadores lado a lado y comparte la comparación mediante su URL, incluso si juegan en regiones distintas.", en: "View two players side by side and share the comparison through its URL, even across different regions."}, alt: {es: "Comparación de dos perfiles en wikiLoL", en: "Two-player comparison in wikiLoL"}, image: asset("wikilol/04-player-compare.png")},
+    {
+      title: { es: "Buscar jugadores", en: "Find players" },
+      description: { es: "Introduce un Riot ID y una región para consultar el perfil, los rangos y las maestrías de un jugador.", en: "Enter a Riot ID and region to look up a player’s profile, ranks, and champion masteries." },
+      alt: { es: "Búsqueda de jugadores en wikiLoL", en: "wikiLoL player search" },
+      image: wikiLolScreenshots("01-search"),
+    },
+    {
+      title: { es: "Campeones actuales", en: "Current champions" },
+      description: { es: "Explora el plantel de la temporada actual y filtra por nombre o rol.", en: "Explore the current season’s roster and filter by name or role." },
+      alt: { es: "Catálogo de campeones actuales con filtros por rol", en: "Current champion roster with role filters" },
+      image: wikiLolScreenshots("02-champion-archive"),
+    },
+    {
+      title: { es: "LoL Classic", en: "LoL Classic" },
+      description: { es: "Consulta el plantel de LoL Classic y abre las fichas de sus variantes de campeones.", en: "Browse the LoL Classic roster and open the champion variant dossiers." },
+      alt: { es: "Catálogo de campeones de LoL Classic", en: "LoL Classic champion roster" },
+      image: wikiLolScreenshots("05-classic-archive"),
+    },
+    {
+      title: { es: "Ficha de campeón", en: "Champion dossier" },
+      description: { es: "La ficha de Ekko reúne su historia, sus roles y una galería de aspectos.", en: "Ekko’s dossier brings together his lore, roles, and skin gallery." },
+      alt: { es: "Ficha y galería de aspectos de Ekko", en: "Ekko’s champion dossier and skin gallery" },
+      image: wikiLolScreenshots("03-champion-detail"),
+    },
+    {
+      title: { es: "Comparar perfiles", en: "Compare profiles" },
+      description: { es: "Compara el rango, el rendimiento y las maestrías de Faker y Chovy en el servidor coreano.", en: "Compare Faker and Chovy’s ranks, performance, and champion masteries on the Korean server." },
+      alt: { es: "Comparativa de Faker y Chovy en el servidor coreano", en: "Faker and Chovy compared on the Korean server" },
+      image: wikiLolScreenshots("04-player-compare"),
+    },
   ],
   "blog-de-viajes": [
     {title: {es: "Encontrar destino", en: "Find a destination"}, description: {es: "Combina duración, temporada, presupuesto y estilo para explorar seis destinos y elegir por dónde empezar.", en: "Combine duration, season, budget, and travel style to explore six destinations and decide where to start."}, alt: {es: "Explorador de destinos con filtros", en: "Destination explorer with filters"}, image: asset("blog-de-viajes/destinations.png")},
