@@ -56,13 +56,10 @@ export const wikiLolCaseStudy: CaseStudy = {
     es: "Una reconstrucción completa para consultar perfiles, comparar jugadores y explorar campeones sin exponer al navegador la complejidad de las APIs de Riot.",
     en: "A full rebuild for looking up profiles, comparing players, and exploring champions without exposing Riot API complexity to the browser.",
   },
-  image: {
-    en: `${import.meta.env.BASE_URL}assets/images/wikiLoL-preview.png`,
-    es: `${import.meta.env.BASE_URL}assets/images/wikiLoL-preview-es.png`,
-  },
+  image: wikiLolScreenshots("06-player-profile"),
   imageAlt: {
-    es: "Interfaz actual de wikiLoL inspirada en los archivos de Runeterra",
-    en: "Current wikiLoL interface inspired by the archives of Runeterra",
+    es: "Perfil de Kaori con clasificación e historial de partidas en wikiLoL",
+    en: "Kaori’s ranked profile and match history in wikiLoL",
   },
   demoUrl: "https://wiki-lol-k.vercel.app/",
   repositoryUrl: "https://github.com/kevin0018/wikiLoL",
@@ -89,8 +86,8 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("01-search"),
-        width: 1265,
-        height: 820,
+        width: 1280,
+        height: 1510,
         alt: {
           es: "Portada de wikiLoL con el formulario de búsqueda por Riot ID y región",
           en: "wikiLoL home page with the Riot ID and region search form",
@@ -118,8 +115,8 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("02-champion-archive"),
-        width: 1265,
-        height: 1252,
+        width: 1280,
+        height: 1200,
         alt: {
           es: "Archivo de campeones de wikiLoL con búsqueda, filtros por rol y fichas resumidas",
           en: "wikiLoL champion archive with search, role filters, and summary dossiers",
@@ -147,8 +144,8 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("03-champion-detail"),
-        width: 1265,
-        height: 1443,
+        width: 1280,
+        height: 1250,
         alt: {
           es: "Ficha de Ekko en wikiLoL con lore, roles y una galería de aspectos",
           en: "Ekko dossier in wikiLoL with lore, roles, and a skin gallery",
@@ -176,8 +173,8 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("04-player-compare"),
-        width: 1265,
-        height: 1444,
+        width: 1280,
+        height: 1020,
         alt: {
           es: "Comparación de dos perfiles de League of Legends con rango, puntos y rendimiento",
           en: "Comparison of two League of Legends profiles with rank, league points, and performance",

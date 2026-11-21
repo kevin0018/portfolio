@@ -14,7 +14,7 @@ function ProjectImage({ project, language, featured = false }: { project: CaseSt
   return <a className="work-preview" href={`#${project.slug}`} aria-label={`${language === "es" ? "Ver proyecto" : "View project"}: ${project.name}`}>
     <div className="work-preview__browser">
       <div className="work-preview__bar" aria-hidden="true"><i /><i /><i /></div>
-      <img src={featured ? imageForLanguage(project.image, language) : scene.image} alt={scene.alt[language]} loading="lazy" width="1440" height="900" />
+      <img src={featured ? imageForLanguage(project.image, language) : scene.image} alt={featured ? project.imageAlt[language] : scene.alt[language]} loading="lazy" width="1440" height="900" />
     </div>
   </a>;
 }

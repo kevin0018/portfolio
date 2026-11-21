@@ -17,6 +17,12 @@ export const projectGallery: Record<string, GalleryView[]> = {
       image: wikiLolScreenshots("01-search"),
     },
     {
+      title: { es: "Perfil e historial", en: "Profile and match history" },
+      description: { es: "El perfil de Kaori muestra su rango, sus campeones más jugados y las partidas recientes con objetos y multibajas.", en: "Kaori’s profile shows their rank, most-played champions, and recent matches with items and multikills." },
+      alt: { es: "Perfil Challenger de Kaori e historial de partidas", en: "Kaori’s Challenger profile and match history" },
+      image: wikiLolScreenshots("06-player-profile"),
+    },
+    {
       title: { es: "Campeones actuales", en: "Current champions" },
       description: { es: "Explora el plantel de la temporada actual y filtra por nombre o rol.", en: "Explore the current season’s roster and filter by name or role." },
       alt: { es: "Catálogo de campeones actuales con filtros por rol", en: "Current champion roster with role filters" },
@@ -27,6 +33,12 @@ export const projectGallery: Record<string, GalleryView[]> = {
       description: { es: "Consulta el plantel de LoL Classic y abre las fichas de sus variantes de campeones.", en: "Browse the LoL Classic roster and open the champion variant dossiers." },
       alt: { es: "Catálogo de campeones de LoL Classic", en: "LoL Classic champion roster" },
       image: wikiLolScreenshots("05-classic-archive"),
+    },
+    {
+      title: { es: "Historia de Ahri", en: "Ahri’s story" },
+      description: { es: "La historia original de Ahri se lee en un libro ilustrado con páginas animadas.", en: "An illustrated book with animated page turns presents Ahri’s original lore." },
+      alt: { es: "Libro de LoL Classic abierto en el capítulo de Ahri", en: "LoL Classic lore book open to Ahri’s chapter" },
+      image: wikiLolScreenshots("07-classic-lore"),
     },
     {
       title: { es: "Ficha de campeón", en: "Champion dossier" },
