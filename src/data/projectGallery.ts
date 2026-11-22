@@ -11,6 +11,12 @@ const asset = (path: string) => `${import.meta.env.BASE_URL}assets/images/${path
 export const projectGallery: Record<string, GalleryView[]> = {
   wikilol: [
     {
+      title: { es: "Historia de Ahri", en: "Ahri’s story" },
+      description: { es: "Separé los campeones actuales de los de LoL Classic. Para leer las historias originales de Classic, diseñé un libro ilustrado con páginas animadas. Aquí está abierto en la historia de Ahri.", en: "I separated the current roster from LoL Classic. For the original Classic stories, I designed an illustrated book with animated page turns. Here it’s open to Ahri’s story." },
+      alt: { es: "Libro de LoL Classic abierto en el capítulo de Ahri", en: "LoL Classic lore book open to Ahri’s chapter" },
+      image: wikiLolScreenshots("07-classic-lore"),
+    },
+    {
       title: { es: "Buscar jugadores", en: "Find players" },
       description: { es: "Introduce un Riot ID y una región para consultar el perfil, los rangos y las maestrías de un jugador.", en: "Enter a Riot ID and region to look up a player’s profile, ranks, and champion masteries." },
       alt: { es: "Búsqueda de jugadores en wikiLoL", en: "wikiLoL player search" },
@@ -33,12 +39,6 @@ export const projectGallery: Record<string, GalleryView[]> = {
       description: { es: "Consulta el plantel de LoL Classic y abre las fichas de sus variantes de campeones.", en: "Browse the LoL Classic roster and open the champion variant dossiers." },
       alt: { es: "Catálogo de campeones de LoL Classic", en: "LoL Classic champion roster" },
       image: wikiLolScreenshots("05-classic-archive"),
-    },
-    {
-      title: { es: "Historia de Ahri", en: "Ahri’s story" },
-      description: { es: "La historia original de Ahri se lee en un libro ilustrado con páginas animadas.", en: "An illustrated book with animated page turns presents Ahri’s original lore." },
-      alt: { es: "Libro de LoL Classic abierto en el capítulo de Ahri", en: "LoL Classic lore book open to Ahri’s chapter" },
-      image: wikiLolScreenshots("07-classic-lore"),
     },
     {
       title: { es: "Ficha de campeón", en: "Champion dossier" },

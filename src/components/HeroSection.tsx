@@ -37,9 +37,11 @@ export function HeroSection({ language, paused = false }: { language: Language; 
         <svg className="desk-identity__marks" viewBox="0 0 40 40" aria-hidden="true"><path d="m8 20 9-15M20 29l15-7" /></svg>
       </div>
       <div className="desk-intro">
-        <h1 id="hero-heading" data-reveal>{es ? <>Así construyo<br />mis <span>proyectos.</span></> : <>How I build<br />my <span>projects.</span></>}</h1>
-        <p data-reveal data-delay="100">{es ? "Desarrollo aplicaciones web. Aquí puedes explorar mis proyectos y las decisiones que hay detrás." : "I build web applications. Explore my projects and the decisions behind them."}</p>
-        <SketchArrow className="desk-intro__arrow" />
+        <h1 id="hero-heading" data-reveal>{es ? <>De la API<br />a la <span>interfaz.</span></> : <>From API<br />to <span>interface.</span></>}</h1>
+        <p data-reveal data-delay="100">{es ? "Diseño cómo se conectan los datos, la lógica y lo que ves en pantalla." : "I design how data and application logic come together on screen."}</p>
+        <a className="desk-case-link" href="#wikilol" data-reveal data-delay="150">
+          {es ? "Cómo reconstruí wikiLoL" : "How I rebuilt wikiLoL"} <span aria-hidden="true">↗</span>
+        </a>
       </div>
       <a className="desk-window desk-window--wiki" href="#wikilol" aria-label={es ? "Explorar wikiLoL" : "Explore wikiLoL"}>
         <BrowserPreview project="wikiLoL" image={`wikilol/01-search-${language}.jpg`} alt={es ? "Portada de wikiLoL con el buscador de jugadores y la clasificación del servidor" : "wikiLoL homepage with player search and the server leaderboard"} />

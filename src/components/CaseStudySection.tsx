@@ -64,7 +64,10 @@ export function CaseStudyDialog({
         <span>{project.descriptor[language]}</span>
       </div>
       <div className="case-dialog__sheet">
-        <p className="case-handnote">{language === "es" ? "Mis notas del proyecto" : "My project notes"}</p>
+        <p className="case-handnote">{project.slug === "wikilol"
+          ? (language === "es" ? "Del Riot ID al perfil" : "From Riot ID to player profile")
+          : (language === "es" ? "Mis notas del proyecto" : "My project notes")}
+        </p>
         <h2 id="case-title"><span>{project.name}</span></h2>
         <div className="case-intro">
           <p>{project.summary[language]}</p>

@@ -3,7 +3,6 @@ import { projectScenes } from "../data/projectScenes";
 import { NorthEastArrow } from "./HeroGraphics";
 
 const captions: Record<string, Record<Language, string>> = {
-  wikilol: { es: "Perfiles, comparativas y archivo de campeones.", en: "Player profiles, comparisons and a champion archive." },
   "blog-de-viajes": { es: "Itinerarios que puedo guardar y compartir.", en: "Itineraries I can save and share." },
   huellas: { es: "Agenda de cuidados de mascotas.", en: "A pet care agenda." },
   pokeshop: { es: "Catálogo y carrito de Pokémon.", en: "A Pokémon catalogue and shopping cart." },
@@ -41,10 +40,14 @@ export function SelectedWork({ language }: { language: Language }) {
       <article className="work-highlight">
         <div className="work-highlight__visual" data-reveal><ProjectImage project={featured} language={language} featured /></div>
         <div className="work-highlight__copy">
-          <span className="work-handnote" aria-hidden="true">{es ? "Mi trabajo\npor dentro" : "Behind\nthe screen"}<svg viewBox="0 0 80 50" fill="none"><path d="M72 7C44 4 28 17 12 36m1-14L11 37l17-2" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
           <h3 data-reveal>{featured.name}</h3>
-          <p className="work-highlight__description" data-reveal data-delay="80">{captions[featured.slug][language]}</p>
-          <p className="work-highlight__detail" data-reveal data-delay="120">{es ? "Una aplicación full stack sobre las APIs de Riot, con contratos compartidos entre frontend y backend." : "A full stack application built on Riot APIs, with shared frontend and backend contracts."}</p>
+          <p className="work-highlight__description" data-reveal data-delay="80">{es ? "De un Riot ID al perfil de Kaori, con su rango, sus campeones y sus últimas partidas." : "From one Riot ID to Kaori’s rank, champions, and recent matches."}</p>
+          <div data-reveal data-delay="120">
+            <p className="work-handnote">
+              {es ? "El servidor reúne los datos de Riot. La interfaz recibe un perfil listo para mostrar." : "The server gathers the data from Riot. The interface gets a profile ready to display."}
+              <svg aria-hidden="true" viewBox="0 0 80 50" fill="none"><path d="M72 7C44 4 28 17 12 36m1-14L11 37l17-2" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            </p>
+          </div>
           <p className="work-stack" data-reveal>{featured.stack.slice(0, 3).join(" · ")}</p>
           <div data-reveal><ProjectLinks project={featured} language={language} featured /></div>
         </div>

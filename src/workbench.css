@@ -24,8 +24,9 @@
 .desk-intro h1 span { position: relative; z-index: 0; white-space: nowrap; }
 .desk-intro h1 span::before { content: ""; position: absolute; z-index: -1; left: -.08em; right: -.05em; bottom: .03em; height: .44em; background: var(--desk-yellow); border-radius: .06em; transform: rotate(-3deg); }
 .desk-intro > p { max-width: 28rem; width: 85%; font-size: clamp(1rem, 1.25vw, 1.35rem); line-height: 1.5; color: var(--desk-muted); }
+.desk-case-link { display: inline-flex; align-items: center; gap: .55rem; margin-top: 1rem; padding-block: .4rem; font-weight: 650; text-decoration: underline; text-decoration-color: var(--desk-yellow); text-underline-offset: .3em; }
+.desk-case-link:hover { text-decoration-color: currentColor; }
 .desk-sketch-arrow { display: block; width: 4.5rem; height: 4.5rem; }
-.desk-intro__arrow { position: absolute; right: 18%; bottom: -4rem; width: 5rem; transform: rotate(-15deg); }
 .desk-window { --window-turn: 4deg; display: block; position: absolute; transform: perspective(1600px) rotate(var(--window-turn)) rotateY(var(--desk-pointer-x, 0deg)) rotateX(var(--desk-pointer-y, 0deg)); transition: transform .65s var(--ease-out); }
 .desk-window::before { content: ""; position: absolute; inset: -1.5rem -.75rem 1rem 1.5rem; border-radius: .65rem; z-index: -1; background: var(--desk-purple); transform: rotate(-1deg); }
 .desk-window:hover { transform: perspective(1600px) rotate(calc(var(--window-turn) - 1.5deg)) translateY(-7px); }
@@ -76,17 +77,16 @@
   .desk-stage { height: 58rem; min-height: 0; }
   .desk-identity { top: 4%; left: 6%; }
   .desk-identity p { font-size: 1.8rem; }
-  .desk-intro { top: 17%; left: 6%; width: 75%; }
-  .desk-intro h1 { font-size: clamp(3rem, 7.3vw, 4.5rem); margin-bottom: 1.25rem; }
+  .desk-intro { top: 16%; left: 6%; width: 75%; }
+  .desk-intro h1 { font-size: clamp(3rem, 7.3vw, 4.5rem); margin-bottom: 1rem; }
   .desk-intro > p { max-width: 25rem; font-size: 1.0625rem; }
-  .desk-intro__arrow { right: 7%; bottom: -3rem; width: 4rem; height: 4rem; transform: rotate(65deg); }
-  .desk-window--wiki { top: 43%; width: 66%; right: 6%; }
+  .desk-window--wiki { top: 46%; width: 66%; right: 6%; }
   .desk-window--travel { top: 72%; bottom: auto; width: 70%; left: 7%; }
   .desk-note { display: none; }
   .desk-note--wiki { top: 52%; right: 1%; font-size: 1.6rem; }
   .desk-note--travel { top: 77%; left: 2%; font-size: 1.6rem; }
   .desk-star { top: 68%; right: 5%; width: 7%; }
-  .desk-dashes { top: 40%; }
+  .desk-dashes { top: 43%; }
   .desk-scribble { top: 84%; right: 3%; width: 20%; }
   .desk-explore { top: 91%; right: 4%; width: 4.5rem; }
   .desk-explore svg { transform: rotate(90deg); }
@@ -106,18 +106,17 @@
   .desk-identity p { font-size: 1.5rem; }
   .desk-identity > span { font-size: .8125rem; letter-spacing: .13em; }
   .desk-identity__marks { width: 2rem; right: -2.1rem; }
-  .desk-intro { top: 17%; width: 88%; }
-  .desk-intro h1 { font-size: clamp(2.5rem, 10vw, 3.4rem); }
+  .desk-intro { top: 15%; width: 88%; }
+  .desk-intro h1 { font-size: clamp(2.5rem, 10vw, 3.4rem); margin-bottom: .75rem; }
   .desk-intro > p { width: 90%; font-size: 1rem; }
-  .desk-intro__arrow { right: .75rem; bottom: -1rem; width: 3rem; height: 3rem; }
-  .desk-window--wiki { top: 45%; width: 80%; right: 6%; }
+  .desk-window--wiki { top: 48%; width: 80%; right: 6%; }
   .desk-window--travel { top: 72%; width: 80%; left: 6%; }
   .desk-note--wiki { top: 46%; right: 1%; font-size: 1.1rem; }
   .desk-note--wiki .desk-sketch-arrow { width: 2rem; height: 3rem; }
   .desk-note--travel { top: 84%; left: 1%; font-size: 1.1rem; }
   .desk-note--travel .desk-sketch-arrow { width: 2rem; height: 2rem; }
   .desk-star { top: 69%; right: 4%; width: 10%; }
-  .desk-dashes { top: 41%; right: 8%; width: 12%; }
+  .desk-dashes { top: 44%; right: 8%; width: 12%; }
   .desk-scribble { display: none; }
   .desk-explore { top: 90%; right: 4%; width: 3.5rem; }
   .desk-footer { font-size: .8125rem; padding-bottom: 2rem; }

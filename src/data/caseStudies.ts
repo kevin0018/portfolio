@@ -53,8 +53,8 @@ export const wikiLolCaseStudy: CaseStudy = {
     en: "Full-stack product · Riot Games",
   },
   summary: {
-    es: "Una reconstrucción completa para consultar perfiles, comparar jugadores y explorar campeones sin exponer al navegador la complejidad de las APIs de Riot.",
-    en: "A full rebuild for looking up profiles, comparing players, and exploring champions without exposing Riot API complexity to the browser.",
+    es: "Reconstruí wikiLoL alrededor de un flujo sencillo. El jugador introduce su Riot ID y región. El servidor consulta las APIs de Riot y reúne la clasificación, las maestrías y el historial de partidas en un perfil con un contrato que comparten React y Express.",
+    en: "I rebuilt wikiLoL around a simple flow. A player enters their Riot ID and region. The server calls Riot’s APIs and brings rank, champion masteries, and match history into one profile using a contract shared by React and Express.",
   },
   image: wikiLolScreenshots("06-player-profile"),
   imageAlt: {
