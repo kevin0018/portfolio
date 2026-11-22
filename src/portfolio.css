@@ -113,7 +113,7 @@ button:active, .solid-link:active, .outline-link:active { transform: scale(.97);
 .case-dialog { width: min(78rem,calc(100% - 3rem)); max-height: calc(100svh - 3rem); margin: auto; padding: 0; background: var(--bg); color: var(--ink); border: 1px solid var(--edge); border-radius: .65rem; overscroll-behavior: contain; scrollbar-gutter: stable; box-shadow: 0 24px 90px #080d1640; animation: case-enter .6s var(--ease-out); }
 .case-dialog::backdrop { background: #080d1680; backdrop-filter: blur(6px); }
 .case-dialog__sheet { padding: clamp(1.4rem, 4vw, 4rem); }
-.case-dialog__bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 1.25rem; padding: .85rem clamp(1.4rem, 4vw, 4rem); background: var(--bg); border-bottom: 1px solid var(--edge); color: var(--muted); font-size: .875rem; }
+.case-dialog__bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 1.25rem; padding: .85rem 1rem; background: var(--bg); border-bottom: 1px solid var(--edge); color: var(--muted); font-size: .875rem; }
 .case-window-dots { display: flex; gap: .35rem; flex-shrink: 0; }
 .case-window-dots i { width: .55rem; height: .55rem; border-radius: 50%; background: #ff7769; }
 .case-window-dots i:nth-child(2) { background: #ffcf43; }
