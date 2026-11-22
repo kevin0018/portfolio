@@ -11,10 +11,10 @@ const asset = (path: string) => `${import.meta.env.BASE_URL}assets/images/${path
 export const projectGallery: Record<string, GalleryView[]> = {
   wikilol: [
     {
-      title: { es: "Historia de Ahri", en: "Ahri’s story" },
-      description: { es: "Separé los campeones actuales de los de LoL Classic. Para leer las historias originales de Classic, diseñé un libro ilustrado con páginas animadas. Aquí está abierto en la historia de Ahri.", en: "I separated the current roster from LoL Classic. For the original Classic stories, I designed an illustrated book with animated page turns. Here it’s open to Ahri’s story." },
-      alt: { es: "Libro de LoL Classic abierto en el capítulo de Ahri", en: "LoL Classic lore book open to Ahri’s chapter" },
-      image: wikiLolScreenshots("07-classic-lore"),
+      title: { es: "Perfil e historial", en: "Profile and match history" },
+      description: { es: "El perfil de Kaori muestra su rango, sus campeones más jugados y las partidas recientes con objetos y multibajas.", en: "Kaori’s profile shows their rank, most-played champions, and recent matches with items and multikills." },
+      alt: { es: "Perfil Challenger de Kaori e historial de partidas", en: "Kaori’s Challenger profile and match history" },
+      image: wikiLolScreenshots("06-player-profile"),
     },
     {
       title: { es: "Buscar jugadores", en: "Find players" },
@@ -23,10 +23,10 @@ export const projectGallery: Record<string, GalleryView[]> = {
       image: wikiLolScreenshots("01-search"),
     },
     {
-      title: { es: "Perfil e historial", en: "Profile and match history" },
-      description: { es: "El perfil de Kaori muestra su rango, sus campeones más jugados y las partidas recientes con objetos y multibajas.", en: "Kaori’s profile shows their rank, most-played champions, and recent matches with items and multikills." },
-      alt: { es: "Perfil Challenger de Kaori e historial de partidas", en: "Kaori’s Challenger profile and match history" },
-      image: wikiLolScreenshots("06-player-profile"),
+      title: { es: "Comparar perfiles", en: "Compare profiles" },
+      description: { es: "Compara el rango, el rendimiento y las maestrías de Faker y Chovy en el servidor coreano.", en: "Compare Faker and Chovy’s ranks, performance, and champion masteries on the Korean server." },
+      alt: { es: "Comparativa de Faker y Chovy en el servidor coreano", en: "Faker and Chovy compared on the Korean server" },
+      image: wikiLolScreenshots("04-player-compare"),
     },
     {
       title: { es: "Campeones actuales", en: "Current champions" },
@@ -35,22 +35,22 @@ export const projectGallery: Record<string, GalleryView[]> = {
       image: wikiLolScreenshots("02-champion-archive"),
     },
     {
-      title: { es: "LoL Classic", en: "LoL Classic" },
-      description: { es: "Consulta el plantel de LoL Classic y abre las fichas de sus variantes de campeones.", en: "Browse the LoL Classic roster and open the champion variant dossiers." },
-      alt: { es: "Catálogo de campeones de LoL Classic", en: "LoL Classic champion roster" },
-      image: wikiLolScreenshots("05-classic-archive"),
-    },
-    {
       title: { es: "Ficha de campeón", en: "Champion dossier" },
       description: { es: "La ficha de Ekko reúne su historia, sus roles y una galería de aspectos.", en: "Ekko’s dossier brings together his lore, roles, and skin gallery." },
       alt: { es: "Ficha y galería de aspectos de Ekko", en: "Ekko’s champion dossier and skin gallery" },
       image: wikiLolScreenshots("03-champion-detail"),
     },
     {
-      title: { es: "Comparar perfiles", en: "Compare profiles" },
-      description: { es: "Compara el rango, el rendimiento y las maestrías de Faker y Chovy en el servidor coreano.", en: "Compare Faker and Chovy’s ranks, performance, and champion masteries on the Korean server." },
-      alt: { es: "Comparativa de Faker y Chovy en el servidor coreano", en: "Faker and Chovy compared on the Korean server" },
-      image: wikiLolScreenshots("04-player-compare"),
+      title: { es: "LoL Classic", en: "LoL Classic" },
+      description: { es: "Consulta el plantel de LoL Classic y abre las fichas de sus variantes de campeones.", en: "Browse the LoL Classic roster and open the champion variant dossiers." },
+      alt: { es: "Catálogo de campeones de LoL Classic", en: "LoL Classic champion roster" },
+      image: wikiLolScreenshots("05-classic-archive"),
+    },
+    {
+      title: { es: "Historia de Ahri", en: "Ahri’s story" },
+      description: { es: "Para LoL Classic añadí un libro ilustrado con páginas animadas, donde se pueden leer historias originales como la de Ahri.", en: "For LoL Classic, I added an illustrated book with animated page turns to read original champion stories like Ahri’s." },
+      alt: { es: "Libro de LoL Classic abierto en el capítulo de Ahri", en: "LoL Classic lore book open to Ahri’s chapter" },
+      image: wikiLolScreenshots("07-classic-lore"),
     },
   ],
   "blog-de-viajes": [

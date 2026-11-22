@@ -40,7 +40,7 @@ export function HeroSection({ language, paused = false }: { language: Language; 
         <h1 id="hero-heading" data-reveal>{es ? <>De la API<br />a la <span>interfaz.</span></> : <>From API<br />to <span>interface.</span></>}</h1>
         <p data-reveal data-delay="100">{es ? "Diseño cómo se conectan los datos, la lógica y lo que ves en pantalla." : "I design how data and application logic come together on screen."}</p>
         <a className="desk-case-link" href="#wikilol" data-reveal data-delay="150">
-          {es ? "Cómo reconstruí wikiLoL" : "How I rebuilt wikiLoL"} <span aria-hidden="true">↗</span>
+          {es ? "Cómo hice wikiLoL" : "How I built wikiLoL"} <span aria-hidden="true">↗</span>
         </a>
       </div>
       <a className="desk-window desk-window--wiki" href="#wikilol" aria-label={es ? "Explorar wikiLoL" : "Explore wikiLoL"}>
