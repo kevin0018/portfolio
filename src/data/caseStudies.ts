@@ -343,8 +343,8 @@ export const huellasCaseStudy: CaseStudy = {
   name: "Huellas",
   descriptor: {es: "Cuidado de mascotas · Proyecto en equipo", en: "Pet care · Team project"},
   summary: {
-    es: "La salud de cada mascota, en un solo lugar: historial, citas y un plan preventivo que se calcula a partir de los cuidados registrados.",
-    en: "Every pet’s health in one place: records, appointments, and a preventive plan calculated from recorded care.",
+    es: "Tinta presenta la cartilla ilustrada de Huellas. Cada mascota tiene su propio historial de salud y, desde la agenda, puedes consultar las próximas citas y los avisos que genera el plan preventivo.",
+    en: "Tinta introduces Huellas’s illustrated health book. Each pet has its own health history, and the agenda shows upcoming appointments and reminders from the preventive plan.",
   },
   contribution: {
     es: "Proyecto de Kevin Hernández, Adriana Elias, Aroa Granja y Fernanda Montalvan. Mi aportación: arquitectura, pruebas y backend, además de la modernización posterior. Diseño y branding originales: Aroa Granja.",
@@ -397,8 +397,8 @@ export const pokeShopCaseStudy: CaseStudy = {
   name: "PokéShop",
   descriptor: {es: "Teletienda Pokémon · Aventura en Kanto", en: "Pokémon shopping channel · Kanto adventure"},
   summary: {
-    es: "Una Poké Ball se abre y Charizard aparece en antena con su precio. La guía de campo permite buscar por hábitat y recorrer las familias evolutivas. Con una cuenta de entrenador puedes comprar con créditos, preparar tu equipo en el PC y retar a los seis líderes de Kanto.",
-    en: "A Poké Ball opens and Charizard appears on air with a price tag. Explore habitats and evolution families in the field guide. Sign in as a trainer to shop with credits, pick your party at the PC and challenge six Gym Leaders across Kanto.",
+    es: "Charizard abre la teletienda y la guía de campo permite buscar por hábitat y recorrer las familias evolutivas. En el modo aventura, con acceso por invitación, compras con créditos ficticios, preparas tu equipo en el PC y retas a seis líderes de Kanto.",
+    en: "Charizard opens the shopping channel, and the field guide lets you search by habitat and explore evolution families. In the invite-only adventure mode, you spend fictional credits, build your team at the PC and challenge six Gym Leaders across Kanto.",
   },
   contribution: {
     es: "Demo educativa independiente, sin pagos ni pedidos reales. Los nombres y las ilustraciones de Pokémon pertenecen a sus titulares; el catálogo utiliza datos de PokéAPI. Sin afiliación oficial.",

@@ -10,6 +10,9 @@
   --accent-ink: #fff9e8;
   --cool: #9474b7;
   --edge: #080d1624;
+  --color-huellas-sheet: oklch(91% .047 142);
+  --color-pokeshop-sheet: oklch(89% .065 289);
+  --color-project-shadow: oklch(18% .04 265 / 25%);
   --font-display: "Onest", Arial, sans-serif;
   --font-body: "Onest", Arial, sans-serif;
   --step-small: 0.875rem;
@@ -34,4 +37,7 @@
   --accent-ink: #17110a;
   --cool: #bc9deb;
   --edge: #f6f3eb26;
+  --color-huellas-sheet: oklch(32% .058 156);
+  --color-pokeshop-sheet: oklch(34% .084 290);
+  --color-project-shadow: oklch(10% .04 265 / 55%);
 }
