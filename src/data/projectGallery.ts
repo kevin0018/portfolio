@@ -1,4 +1,4 @@
-import { wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
+import { huellasScreenshots, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
 
 type GalleryView = {
   title: Record<Language, string>;
@@ -60,9 +60,48 @@ export const projectGallery: Record<string, GalleryView[]> = {
     {title: {es: "Leer las guías", en: "Read the guides"}, description: {es: "Artículos de planificación y presupuesto acompañan los destinos para pasar de la inspiración a un viaje preparado.", en: "Planning and budget articles accompany the destinations to help turn inspiration into a prepared trip."}, alt: {es: "Revista de viajes con artículos y guías", en: "Travel journal with articles and guides"}, image: asset("blog-de-viajes/journal.png")},
   ],
   huellas: [
-    {title: {es: "Agenda de cuidados", en: "Care agenda"}, description: {es: "Reúne las mascotas, los avisos activos y los siguientes cuidados en una sola vista. Desde aquí puedes consultar las citas y abrir cada perfil.", en: "Pets, active reminders, and upcoming care come together in one view. Open appointments or each pet’s profile from here."}, alt: {es: "Agenda de Huellas extraída del vídeo, minuto 1:52", en: "Huellas care agenda from the tour at 1:52"}, image: asset("huellas/care-agenda.jpg")},
-    {title: {es: "Cartilla y documentos", en: "Records and documents"}, description: {es: "Consulta el historial, adjunta documentos privados y elige qué información incluir en un resumen descargable o en un enlace temporal.", en: "Read the history, attach private documents, and choose which information to include in a downloadable summary or temporary link."}, alt: {es: "Historial y opciones de resumen de Huellas, minuto 1:18", en: "Huellas history and summary options from the tour at 1:18"}, image: asset("huellas/health-record.jpg")},
-    {title: {es: "Plan preventivo", en: "Preventive plan"}, description: {es: "Distingue lo vencido, lo próximo y lo que está al día. Registrar un cuidado actualiza el plan y permite consultar cómo se calcula cada fecha.", en: "See what is overdue, upcoming, or up to date. Recording care updates the plan, and each date’s calculation can be inspected."}, alt: {es: "Plan preventivo de Rocky en Huellas, minuto 1:34", en: "Rocky’s preventive plan in Huellas from the tour at 1:34"}, image: asset("huellas/preventive-plan.jpg")},
+    {
+      title: { es: "Agenda de cuidados", en: "Care agenda" },
+      description: { es: "Reúne las mascotas, los avisos activos y los siguientes cuidados. Desde aquí puedes consultar las citas y abrir cada perfil.", en: "Pets, active reminders, and upcoming care come together in one view. Open appointments or each pet’s profile from here." },
+      alt: { es: "Mis cartillas con los avisos activos y las fichas de Rocky y Miso", en: "My health books showing active reminders and the profiles of Rocky and Miso" },
+      image: huellasScreenshots("care-agenda"),
+    },
+    {
+      title: { es: "Cartilla y documentos", en: "Records and documents" },
+      description: { es: "Consulta el historial, adjunta documentos privados y elige qué incluir en un resumen descargable o en un enlace temporal.", en: "Read the history, attach private documents, and choose what goes in a downloadable summary or a temporary link." },
+      alt: { es: "Historial de Rocky con un informe PDF y las opciones para compartir el resumen", en: "Rocky’s history with a PDF report and summary sharing options" },
+      image: huellasScreenshots("health-record"),
+    },
+    {
+      title: { es: "Plan preventivo", en: "Preventive plan" },
+      description: { es: "Distingue lo vencido, lo próximo y lo que está al día. Cada cuidado registrado actualiza el plan.", en: "See what is overdue, upcoming, or up to date. Each recorded care event updates the plan." },
+      alt: { es: "Plan preventivo de Rocky con filtros por estado", en: "Rocky’s preventive plan with status filters" },
+      image: huellasScreenshots("preventive-plan"),
+    },
+    {
+      title: { es: "Citas", en: "Appointments" },
+      description: { es: "Consulta las visitas programadas para cada mascota y conserva el historial de citas.", en: "Check upcoming visits for each pet and keep a record of past appointments." },
+      alt: { es: "Dos citas programadas para Rocky y Miso", en: "Two scheduled appointments for Rocky and Miso" },
+      image: huellasScreenshots("appointments"),
+    },
+    {
+      title: { es: "Portada", en: "Home" },
+      description: { es: "Tinta presenta la cartilla digital y sus funciones antes de crear una cuenta.", en: "Tinta introduces the digital health book and its features before you create an account." },
+      alt: { es: "Portada de Huellas con Tinta y la cartilla ilustrada", en: "Huellas home page with Tinta and the illustrated health book" },
+      image: huellasScreenshots("home"),
+    },
+    {
+      title: { es: "Inicio de sesión", en: "Sign-in" },
+      description: { es: "Las tres mascotas reaccionan al pasar del correo a la contraseña y al mostrarla.", en: "The three pets react when you switch from email to password and when you reveal the password." },
+      alt: { es: "Formulario de inicio de sesión junto a tres mascotas ilustradas", en: "Sign-in form beside three illustrated pets" },
+      image: huellasScreenshots("login"),
+    },
+    {
+      title: { es: "Registro", en: "Registration" },
+      description: { es: "El formulario permite crear una cuenta como titular de mascotas o como voluntario.", en: "The registration form lets you create a pet owner or volunteer account." },
+      alt: { es: "Formulario de registro con selección de tipo de cuenta y las tres mascotas", en: "Registration form with account type selection and the three pets" },
+      image: huellasScreenshots("register"),
+    },
   ],
   pokeshop: [
     {

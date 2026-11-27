@@ -12,6 +12,11 @@ export function wikiLolScreenshots(name: string): LocalizedText {
   return { en: `${folder}/${name}-en.jpg`, es: `${folder}/${name}-es.jpg` };
 }
 
+export function huellasScreenshots(name: string, extension = "jpg"): LocalizedText {
+  const folder = `${import.meta.env.BASE_URL}assets/images/huellas`;
+  return { en: `${folder}/${name}-en.${extension}`, es: `${folder}/${name}-es.${extension}` };
+}
+
 export type CaseStudyStep = {
   id: string;
   label: LocalizedText;
@@ -345,7 +350,7 @@ export const huellasCaseStudy: CaseStudy = {
     es: "Proyecto de Kevin Hernández, Adriana Elias, Aroa Granja y Fernanda Montalvan. Mi aportación: arquitectura, pruebas y backend, además de la modernización posterior. Diseño y branding originales: Aroa Granja.",
     en: "A project by Kevin Hernández, Adriana Elias, Aroa Granja, and Fernanda Montalvan. My contribution: architecture, testing, and backend, plus subsequent modernization. Original design and branding: Aroa Granja.",
   },
-  image: `${import.meta.env.BASE_URL}assets/images/huellas/health-book.png`,
+  image: huellasScreenshots("health-book", "png"),
   imageAlt: {es: "Cartilla de salud de Huellas con datos ficticios de demostración", en: "Huellas health book with fictional demonstration data"},
   demoUrl: "https://huellas-frontend.vercel.app/",
   videoUrl: "https://github.com/kevin0018/Huellas/blob/main/docs/media/huellas-tour.mp4",
