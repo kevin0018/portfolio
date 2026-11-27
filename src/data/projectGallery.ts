@@ -63,13 +63,13 @@ export const projectGallery: Record<string, GalleryView[]> = {
     {
       title: { es: "Agenda de cuidados", en: "Care agenda" },
       description: { es: "Reúne las mascotas, los avisos activos y los siguientes cuidados. Desde aquí puedes consultar las citas y abrir cada perfil.", en: "Pets, active reminders, and upcoming care come together in one view. Open appointments or each pet’s profile from here." },
-      alt: { es: "Mis cartillas con los avisos activos y las fichas de Rocky y Miso", en: "My health books showing active reminders and the profiles of Rocky and Miso" },
+      alt: { es: "Mis cartillas de Juan con los avisos activos y las fichas de sus mascotas", en: "Juan’s health books showing active reminders and his pets’ profiles" },
       image: huellasScreenshots("care-agenda"),
     },
     {
       title: { es: "Cartilla y documentos", en: "Records and documents" },
       description: { es: "Consulta el historial, adjunta documentos privados y elige qué incluir en un resumen descargable o en un enlace temporal.", en: "Read the history, attach private documents, and choose what goes in a downloadable summary or a temporary link." },
-      alt: { es: "Historial de Rocky con un informe PDF y las opciones para compartir el resumen", en: "Rocky’s history with a PDF report and summary sharing options" },
+      alt: { es: "Historial de Rocky y opciones para descargar o compartir el resumen", en: "Rocky’s health history and options to download or share the summary" },
       image: huellasScreenshots("health-record"),
     },
     {
@@ -81,7 +81,7 @@ export const projectGallery: Record<string, GalleryView[]> = {
     {
       title: { es: "Citas", en: "Appointments" },
       description: { es: "Consulta las visitas programadas para cada mascota y conserva el historial de citas.", en: "Check upcoming visits for each pet and keep a record of past appointments." },
-      alt: { es: "Dos citas programadas para Rocky y Miso", en: "Two scheduled appointments for Rocky and Miso" },
+      alt: { es: "Citas programadas para las mascotas de Juan", en: "Scheduled appointments for Juan’s pets" },
       image: huellasScreenshots("appointments"),
     },
     {

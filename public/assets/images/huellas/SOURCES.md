@@ -1,7 +1,7 @@
 # Huellas captures
 
 Screenshots of Huellas at commit `18cb48f`, from a running local frontend and API
-with a disposable account and fictional records. The English and Spanish
+using Juan’s seeded demo account for the signed-in views. The English and Spanish
 gallery captures and the compact Spanish home cover come from
 `Huellas/docs/portfolio`. The full health book covers come from
 `Huellas/docs/huellas-preview.png` and `Huellas/docs/huellas-preview-es.png`.
