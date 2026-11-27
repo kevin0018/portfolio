@@ -5,7 +5,7 @@ import { NorthEastArrow } from "./HeroGraphics";
 const captions: Record<string, Record<Language, string>> = {
   "blog-de-viajes": { es: "Itinerarios que puedo guardar y compartir.", en: "Itineraries I can save and share." },
   huellas: { es: "Agenda de cuidados de mascotas.", en: "A pet care agenda." },
-  pokeshop: { es: "Catálogo y carrito de Pokémon.", en: "A Pokémon catalogue and shopping cart." },
+  pokeshop: { es: "De la teletienda al primer gimnasio de Kanto.", en: "From a Pokémon shopping channel to your first Kanto Gym." },
 };
 
 function ProjectImage({ project, language, featured = false }: { project: CaseStudy; language: Language; featured?: boolean }) {
