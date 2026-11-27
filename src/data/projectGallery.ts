@@ -73,6 +73,24 @@ export const projectGallery: Record<string, GalleryView[]> = {
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/01-inicio.mp4`,
     },
     {
+      title: { es: "Guía de campo", en: "Field guide" },
+      description: { es: "Bosque, Costa y Cueva filtran la guía por hábitat. La búsqueda por nombre o número se combina con el hábitat seleccionado.", en: "Forest, Coast and Cave filter the guide by habitat. Search by name or Pokédex number within the selected habitat." },
+      alt: { es: "Guía de campo con tres hábitats ilustrados y tarjetas con medidas y precios.", en: "Field guide with three illustrated habitats and Pokémon cards showing measurements and prices." },
+      image: { es: asset("pokeshop/catalog.png"), en: asset("pokeshop/catalog-en.jpg") },
+    },
+    {
+      title: { es: "Ficha Pokémon", en: "Pokémon profile" },
+      description: { es: "La ficha de Charizard reúne su familia evolutiva, habilidades y recomendaciones.", en: "Charizard’s profile brings together its evolution family, abilities and related Pokémon." },
+      alt: { es: "Ficha de Charizard con las evoluciones a la izquierda y los Pokémon recomendados a la derecha.", en: "Charizard’s profile with its evolution family on the left and related Pokémon on the right." },
+      image: { es: asset("pokeshop/detail-es.jpg"), en: asset("pokeshop/detail-en.jpg") },
+    },
+    {
+      title: { es: "Carrito", en: "Shopping cart" },
+      description: { es: "Charizard y Bulbasaur esperan en la tienda de Ciudad Verde mientras se revisan los artículos y el total del pedido.", en: "Charizard and Bulbasaur wait in the Viridian City shop while the shopper reviews the items and order total." },
+      alt: { es: "Carrito de PokéShop con el mapa de la tienda, dos Pokémon y el resumen de compra.", en: "PokéShop cart with the shop map, two Pokémon and the order summary." },
+      image: { es: asset("pokeshop/cart.png"), en: asset("pokeshop/cart-en.jpg") },
+    },
+    {
       title: {"es": "Centro Pokémon", "en": "Pokémon Center"},
       description: {"es": "El entrenador cruza la puerta al iniciar sesión.", "en": "The trainer steps through the door after signing in."},
       alt: {"es": "Centro Pokémon", "en": "Pokémon Center"},

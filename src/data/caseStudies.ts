@@ -392,14 +392,14 @@ export const pokeShopCaseStudy: CaseStudy = {
   name: "PokéShop",
   descriptor: {es: "Teletienda Pokémon · Aventura en Kanto", en: "Pokémon shopping channel · Kanto adventure"},
   summary: {
-    es: "Una Poké Ball se abre y Charizard aparece en antena con su precio. Puedes explorar el catálogo o, con una cuenta de entrenador, comprar Pokémon con créditos, preparar tu equipo en el PC y retar a los seis líderes del mapa de Kanto.",
-    en: "A Poké Ball opens and Charizard appears on air with a price tag. Browse the catalog or sign in as a trainer to buy Pokémon with credits, pick your party at the PC, and challenge six Gym Leaders across Kanto.",
+    es: "Una Poké Ball se abre y Charizard aparece en antena con su precio. La guía de campo permite buscar por hábitat y recorrer las familias evolutivas. Con una cuenta de entrenador puedes comprar con créditos, preparar tu equipo en el PC y retar a los seis líderes de Kanto.",
+    en: "A Poké Ball opens and Charizard appears on air with a price tag. Explore habitats and evolution families in the field guide. Sign in as a trainer to shop with credits, pick your party at the PC and challenge six Gym Leaders across Kanto.",
   },
   contribution: {
     es: "Demo educativa independiente, sin pagos ni pedidos reales. Los nombres y las ilustraciones de Pokémon pertenecen a sus titulares; el catálogo utiliza datos de PokéAPI. Sin afiliación oficial.",
     en: "Independent educational demo, without payments or real orders. Pokémon names and artwork belong to their rights holders; the catalog uses data from PokéAPI. No official affiliation.",
   },
-  image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/01-inicio.jpg`,
+  image: { es: `${import.meta.env.BASE_URL}assets/images/pokeshop/home.png`, en: `${import.meta.env.BASE_URL}assets/images/pokeshop/home-en.jpg` },
   imageAlt: {es: "Charizard en antena con su precio en PokéShop", en: "Charizard on air with its price on PokéShop"},
   demoUrl: "https://pokeshop-app.duckdns.org",
   repositoryUrl: "https://github.com/kevin0018/PokeShop",
