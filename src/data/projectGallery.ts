@@ -102,6 +102,13 @@ export const projectGallery: Record<string, GalleryView[]> = {
       alt: { es: "Formulario de registro con selección de tipo de cuenta y las tres mascotas", en: "Registration form with account type selection and the three pets" },
       image: huellasScreenshots("register"),
     },
+    {
+      title: { es: "Recorrido con Juan", en: "Walkthrough with Juan" },
+      description: { es: "Recorre la interfaz actual: las mascotas del login, la agenda de Juan, la cartilla de Rocky, el plan preventivo y las citas.", en: "Explore the current interface: the sign-in pets, Juan’s agenda, Rocky’s health book, the preventive plan, and appointments." },
+      alt: { es: "Vídeo de la interfaz actual de Huellas con la cuenta de pruebas de Juan", en: "Video of the current Huellas interface using Juan’s demo account" },
+      image: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour.png`,
+      video: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour.mp4`,
+    },
   ],
   pokeshop: [
     {

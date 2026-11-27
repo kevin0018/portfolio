@@ -153,7 +153,7 @@ The repository must use **GitHub Actions** as its Pages source. The manual
 The portfolio preview contains captures from personal and team projects. Huellas
 was built with Adriana Elias, Aroa Granja, and Fernanda Montalvan. My contribution
 covers architecture, testing, backend, and subsequent modernization; Aroa created
-the original design and branding. Huellas links to its [live demo](https://huellas-frontend.vercel.app/) and recorded tour. League of
+the original design and branding. The [Huellas case study](https://kevin0018.github.io/portfolio/#huellas) includes screenshots and a walkthrough of the current interface using Juan’s demo account. League of
 Legends imagery shown inside the wikiLoL capture belongs to Riot Games. wikiLoL
 is a non-commercial educational project and is not affiliated with, endorsed
 by, or sponsored by Riot Games.

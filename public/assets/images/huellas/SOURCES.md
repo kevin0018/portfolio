@@ -7,6 +7,10 @@ gallery captures and the compact Spanish home cover come from
 `Huellas/docs/huellas-preview.png` and `Huellas/docs/huellas-preview-es.png`.
 The preventive catalog retains its stored Spanish procedure names.
 
+The current walkthrough and its poster are in `assets/videos/huellas/`. They
+come from `Huellas/docs/media/huellas-tour.mp4` and
+`Huellas/docs/huellas-tour-preview.png`.
+
 The earlier unlocalized images remain available. The original agenda, history
 and plan images were frames at 01:52, 01:18 and 01:34 of the Huellas tour.
 

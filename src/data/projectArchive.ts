@@ -24,7 +24,6 @@ export const projectArchive: ArchivedProject[] = [
     },
     image: `${import.meta.env.BASE_URL}assets/images/huellas.png`,
     stack: ["React", "TypeScript", "Express", "Prisma"],
-    demoUrl: "https://huellas-frontend.vercel.app/",
     repositoryUrl: "https://github.com/kevin0018/Huellas",
   },
   {
