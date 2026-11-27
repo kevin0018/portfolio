@@ -1,4 +1,4 @@
-import { huellasScreenshots, type ImageSource, type Language } from "./caseStudies";
+import { huellasScreenshots, wikiLolCaseStudy, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
 
 const asset = (path: string) => `${import.meta.env.BASE_URL}assets/${path}`;
 
@@ -27,9 +27,10 @@ export const projectScenes: Record<string, ProjectScene> = {
   },
   wikilol: {
     description: {
-      es: "Perfiles, historial de partidas y comparativas de jugadores a partir de su Riot ID.",
-      en: "Player profiles, match history and head-to-head comparisons from a Riot ID.",
+      es: "Busca por Riot ID para consultar rangos, maestrías y partidas recientes. Compara dos jugadores, incluso si juegan en regiones distintas.",
+      en: "Look up a Riot ID to see ranks, champion masteries and recent matches. Compare two players, even across regions.",
     },
+    images: [wikiLolCaseStudy.image, wikiLolScreenshots("04-player-compare")],
   },
   "blog-de-viajes": {
     description: {

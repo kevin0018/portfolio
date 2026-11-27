@@ -54,8 +54,8 @@ export const wikiLolCaseStudy: CaseStudy = {
   index: "01",
   name: "wikiLoL",
   descriptor: {
-    es: "Producto full-stack · Riot Games",
-    en: "Full-stack product · Riot Games",
+    es: "League of Legends · Proyecto personal",
+    en: "League of Legends · Personal project",
   },
   summary: {
     es: "Hice wikiLoL para que puedas consultar y comparar jugadores de League of Legends por Riot ID y región. El servidor consulta las APIs de Riot y reúne la clasificación, las maestrías y el historial de partidas en un perfil con un contrato que comparten React y Express.",

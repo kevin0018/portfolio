@@ -5,8 +5,8 @@
 Kevin selected the original third concept, “Mesa de trabajo”, for the hero.
 It replaces the cinematic hero with a theme-aware paper field, a navigation rail,
 large black typography and overlapping windows containing actual project captures.
-The projects section opens with Huellas and PokéShop as paired features, followed
-by compact previews of wikiLoL and Blog de Viajes.
+The projects section opens with three equally prominent projects: Huellas,
+PokéShop and wikiLoL. A compact preview of Blog de Viajes follows.
 Case-study dialogs extend the same workbench language: paper surfaces, heavy
 marker titles, handwritten notes and lavender-backed product windows. Their
 window bar stays visible while scrolling. All scrollable surfaces use thin,
@@ -50,12 +50,14 @@ manual changes persist under `portfolio-theme`, with a storage-blocked fallback.
 
 ## Selected projects
 
-`src/projects.css` gives Huellas and PokéShop two screenshots each. Huellas pairs
+`src/projects.css` gives each featured project two screenshots. Huellas pairs
 its illustrated homepage with the care agenda on a green sheet. PokéShop pairs
-its habitat guide with a gym battle on a lavender sheet. The two features have
-equal width on desktop and stack on phones. wikiLoL and Blog de Viajes follow
-with a single screenshot each. Every preview opens its case study and every
-project links to its repository.
+its habitat guide with a gym battle on a lavender sheet. wikiLoL pairs a ranked
+player profile with a side-by-side comparison on a warm yellow sheet. The
+features share a row on wide screens, become horizontal rows at intermediate
+widths and stack their images above the copy on phones. Blog de Viajes follows
+with a single screenshot. Every preview opens its case study and every project
+links to its repository.
 
 ## Motion and responsive behavior
 

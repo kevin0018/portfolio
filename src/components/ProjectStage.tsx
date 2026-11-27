@@ -58,14 +58,12 @@ export function SelectedWork({ language }: { language: Language }) {
           <h2 id="work-heading"><span>{language === "es" ? "Proyectos" : "Projects"}</span></h2>
         </header>
         <div className="work-gallery">
-          {[huellasCaseStudy, pokeShopCaseStudy].map(project => (
+          {[huellasCaseStudy, pokeShopCaseStudy, wikiLolCaseStudy].map(project => (
             <ProjectCard key={project.slug} project={project} language={language} featured />
           ))}
         </div>
-        <div className="work-gallery work-gallery--compact">
-          {[wikiLolCaseStudy, travelBlogCaseStudy].map(project => (
-            <ProjectCard key={project.slug} project={project} language={language} />
-          ))}
+        <div className="work-gallery--compact">
+          <ProjectCard project={travelBlogCaseStudy} language={language} />
         </div>
       </div>
     </section>

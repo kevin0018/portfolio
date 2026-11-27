@@ -12,6 +12,7 @@
   --edge: #080d1624;
   --color-huellas-sheet: oklch(91% .047 142);
   --color-pokeshop-sheet: oklch(89% .065 289);
+  --color-wikilol-sheet: oklch(91% .073 78);
   --color-project-shadow: oklch(18% .04 265 / 25%);
   --font-display: "Onest", Arial, sans-serif;
   --font-body: "Onest", Arial, sans-serif;
@@ -39,5 +40,6 @@
   --edge: #f6f3eb26;
   --color-huellas-sheet: oklch(32% .058 156);
   --color-pokeshop-sheet: oklch(34% .084 290);
+  --color-wikilol-sheet: oklch(35% .067 70);
   --color-project-shadow: oklch(10% .04 265 / 55%);
 }
