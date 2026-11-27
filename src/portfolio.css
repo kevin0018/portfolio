@@ -236,3 +236,5 @@ html:has([data-motion-paused=true]) { scroll-behavior: auto; }
   .case-dialog__bar { gap: .65rem; }
   .case-dock { bottom: 1rem; right: 1rem; }
 }
+
+.case-gallery__video { display: block; width: 100%; max-height: 65svh; aspect-ratio: 16 / 10; background: #111; }

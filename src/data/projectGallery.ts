@@ -5,6 +5,7 @@ type GalleryView = {
   description: Record<Language, string>;
   alt: Record<Language, string>;
   image: ImageSource;
+  video?: string;
 };
 const asset = (path: string) => `${import.meta.env.BASE_URL}assets/images/${path}`;
 
@@ -64,8 +65,33 @@ export const projectGallery: Record<string, GalleryView[]> = {
     {title: {es: "Plan preventivo", en: "Preventive plan"}, description: {es: "Distingue lo vencido, lo próximo y lo que está al día. Registrar un cuidado actualiza el plan y permite consultar cómo se calcula cada fecha.", en: "See what is overdue, upcoming, or up to date. Recording care updates the plan, and each date’s calculation can be inspected."}, alt: {es: "Plan preventivo de Rocky en Huellas, minuto 1:34", en: "Rocky’s preventive plan in Huellas from the tour at 1:34"}, image: asset("huellas/preventive-plan.jpg")},
   ],
   pokeshop: [
-    {title: {es: "Elegir un inicial", en: "Choose a starter"}, description: {es: "Bulbasaur, Charmander y Squirtle abren la tienda. Entra en sus fichas o explora el catálogo de Kanto desde la portada.", en: "Bulbasaur, Charmander, and Squirtle introduce the shop. Open their details or explore the Kanto catalog from the home page."}, alt: {es: "Portada de PokeShop con los iniciales de Kanto", en: "PokeShop home featuring Kanto starters"}, image: asset("pokeshop/home.png")},
-    {title: {es: "Filtrar el catálogo", en: "Filter the catalog"}, description: {es: "Busca por nombre y combina tipo, región, generación y forma. Aplica tus filtros y comparte la selección mediante la URL.", en: "Search by name and combine type, region, generation, and form. Apply your filters and share the selection through its URL."}, alt: {es: "Catálogo paginado de PokeShop", en: "PokeShop paginated catalog"}, image: asset("pokeshop/catalog.png")},
-    {title: {es: "Preparar el carrito", en: "Build your cart"}, description: {es: "Añade Pokémon, ajusta cantidades y consulta el total. El carrito se conserva al volver; los precios y el stock son ficticios y no se realizan compras.", en: "Add Pokémon, adjust quantities, and check the total. Your cart is saved for your return; prices and stock are fictional and no purchases are made."}, alt: {es: "Carrito persistente de PokeShop con resumen de productos", en: "PokeShop persistent cart with product summary"}, image: asset("pokeshop/cart.png")},
+    {
+      title: {"es": "La Poké Ball", "en": "The Poké Ball"},
+      description: {"es": "Charizard sale de la Poké Ball y aparece su oferta.", "en": "Charizard emerges from the Poké Ball as its offer appears."},
+      alt: {"es": "La Poké Ball", "en": "The Poké Ball"},
+      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/01-inicio.jpg`,
+      video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/01-inicio.mp4`,
+    },
+    {
+      title: {"es": "Centro Pokémon", "en": "Pokémon Center"},
+      description: {"es": "El entrenador cruza la puerta al iniciar sesión.", "en": "The trainer steps through the door after signing in."},
+      alt: {"es": "Centro Pokémon", "en": "Pokémon Center"},
+      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/02-centro.jpg`,
+      video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/02-centro.mp4`,
+    },
+    {
+      title: {"es": "Caja del PC", "en": "PC storage"},
+      description: {"es": "El entrenador camina hasta el PC y abre su caja.", "en": "The trainer walks to the PC and opens Pokémon storage."},
+      alt: {"es": "Caja del PC", "en": "PC storage"},
+      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/03-pc.jpg`,
+      video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/03-pc.mp4`,
+    },
+    {
+      title: {"es": "Combate de gimnasio", "en": "Gym battle"},
+      description: {"es": "De la entrada al gimnasio al primer Látigo Cepa.", "en": "From the gym entrance to the first Vine Whip."},
+      alt: {"es": "Combate de gimnasio", "en": "Gym battle"},
+      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/04-combate.jpg`,
+      video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/04-combate.mp4`,
+    },
   ],
 };

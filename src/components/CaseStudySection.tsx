@@ -120,7 +120,12 @@ export function CaseStudyDialog({
             </div>
             <div className="case-gallery__frame">
               <div className="case-gallery__chrome" aria-hidden="true"><span className="case-window-dots"><i /><i /><i /></span></div>
-              <a
+              {view.video ? (
+                <video key={view.video} className="case-gallery__video" src={minimized ? undefined : view.video}
+                  poster={galleryImage} controls playsInline muted preload="metadata"
+                  autoPlay={!minimized && !window.matchMedia("(prefers-reduced-motion: reduce)").matches}
+                  aria-label={view.title[language]} />
+              ) : <a
                 className="case-gallery__image"
                 href={galleryImage}
                 target="_blank"
@@ -138,7 +143,7 @@ export function CaseStudyDialog({
                   width="1440"
                   height="900"
                 />
-              </a>
+              </a>}
             </div>
             <p className="case-gallery__caption" aria-live="polite">
               {view.description[language]}
