@@ -238,3 +238,19 @@ html:has([data-motion-paused=true]) { scroll-behavior: auto; }
 }
 
 .case-gallery__video { display: block; width: 100%; max-height: 65svh; aspect-ratio: 16 / 10; background: #111; }
+
+.resume-trigger { border: 1px solid currentColor; border-radius: 2rem; padding: .35rem .85rem; background: transparent; }
+.contact-socials:has(.resume-trigger) { align-items: center; flex-wrap: wrap; }
+.resume-dialog {
+  margin: auto; width: min(27rem, 92vw); padding: 1.6rem;
+  border: 1px solid var(--edge); border-radius: 1rem;
+  background: var(--bg); color: var(--ink); text-align: left;
+}
+.resume-dialog::backdrop { background: rgb(10 14 22 / 65%); }
+.contact-sheet .resume-dialog h2 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -.03em; }
+.contact-sheet .resume-dialog p { margin: .4rem 0 1rem; font-size: 1rem; }
+.resume-dialog a { display: grid; gap: .2rem; padding: .8rem 1rem; margin-block: .6rem; border: 1px solid var(--edge); border-radius: .6rem; }
+.resume-dialog a:hover { border-color: var(--ink); }
+.resume-dialog a span { font-size: .9rem; color: var(--muted); }
+.resume-dialog form { margin-top: 1rem; text-align: right; }
+.resume-dialog form button { padding: .4rem .7rem; }

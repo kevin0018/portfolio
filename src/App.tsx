@@ -4,6 +4,7 @@ import { HeroSection } from "./components/HeroSection";
 import { ProfessionalJourney } from "./components/ProfessionalJourney";
 import { MotionEffects } from "./components/MotionEffects";
 import { SelectedWork } from "./components/ProjectStage";
+import { ResumeDownload } from "./components/ResumeDownload";
 import { SiteHeader } from "./components/SiteHeader";
 import { featuredCaseStudies, type Language } from "./data/caseStudies";
 
@@ -114,13 +115,7 @@ function App() {
             >
               LinkedIn
             </a>
-            <a
-              href={`${import.meta.env.BASE_URL}cv/index.html`}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {language === "es" ? "Mi CV" : "My résumé"}
-            </a>
+            <ResumeDownload language={language} />
           </div>
           <a className="solid-link" href="mailto:akevin.2215@gmail.com">
             {language === "es" ? "Escríbeme" : "Email me"}
