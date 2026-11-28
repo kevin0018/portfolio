@@ -202,13 +202,13 @@ export const travelBlogCaseStudy: CaseStudy = {
     en: "Editorial experience · Local-first planner",
   },
   summary: {
-    es: "Un blog estático convertido en producto: seis destinos filtrables, guías tipadas y un itinerario persistente y compartible que no necesita cuenta ni backend.",
-    en: "A static blog turned into a product: six filterable destinations, typed guides, and a persistent, shareable itinerary with no account or backend required.",
+    es: "Un blog estático convertido en producto: 18 destinos filtrables, guías tipadas y un itinerario persistente y compartible que no necesita cuenta ni backend.",
+    en: "A static blog turned into a product: 18 filterable destinations, typed guides, and a persistent, shareable itinerary with no account or backend required.",
   },
   image: `${import.meta.env.BASE_URL}assets/images/blog-de-viajes-preview.jpg`,
   imageAlt: {
-    es: "Portada actual de Blog de Viajes con una ruta trazada sobre un paisaje",
-    en: "Current Blog de Viajes home page with a route drawn over a landscape",
+    es: "Portada actual de Blog de Viajes con Barcelona como destino destacado",
+    en: "Current Blog de Viajes home page with Barcelona as the featured destination",
   },
   demoUrl: "https://kevin0018.github.io/Blog-de-Viajes/",
   repositoryUrl: "https://github.com/kevin0018/Blog-de-Viajes",
@@ -226,8 +226,8 @@ export const travelBlogCaseStudy: CaseStudy = {
         en: "Inspiration starts with real constraints",
       },
       body: {
-        es: "Seis destinos pueden filtrarse por duración, temporada, presupuesto y estilo de viaje. La exploración conduce a guías de ciudad completas en lugar de terminar en una cuadrícula de fotografías.",
-        en: "Six destinations can be filtered by duration, season, budget, and travel style. Exploration leads into complete city guides instead of ending at a grid of photographs.",
+        es: "18 destinos pueden filtrarse por duración, temporada, presupuesto y estilo de viaje. La exploración conduce a guías de ciudad completas en lugar de terminar en una cuadrícula de fotografías.",
+        en: "18 destinations can be filtered by duration, season, budget, and travel style. Exploration leads into complete city guides instead of ending at a grid of photographs.",
       },
       evidence: {
         es: "Filtros combinables · rutas dinámicas · estados vacíos propios.",
@@ -238,8 +238,8 @@ export const travelBlogCaseStudy: CaseStudy = {
         width: 1440,
         height: 900,
         alt: {
-          es: "Portada de Blog de Viajes con una ruta dibujada sobre un paisaje y accesos para comenzar a planificar",
-          en: "Blog de Viajes home page with a route drawn over a landscape and actions to start planning",
+          es: "Portada de Blog de Viajes con una fotografía aérea de Barcelona y accesos para comenzar a planificar",
+          en: "Blog de Viajes home page with Barcelona as the featured destination and actions to start planning",
         },
         caption: {
           es: "Portada · descubrir y comenzar una ruta",
@@ -267,8 +267,8 @@ export const travelBlogCaseStudy: CaseStudy = {
         width: 1574,
         height: 1262,
         alt: {
-          es: "Catálogo de seis destinos con filtros de duración, temporada, presupuesto y estilo",
-          en: "Catalogue of six destinations with duration, season, budget, and travel-style filters",
+          es: "Catálogo de 18 destinos con filtros de duración, temporada, presupuesto y estilo",
+          en: "Catalogue of 18 destinations with duration, season, budget, and travel-style filters",
         },
         caption: {
           es: "Destinos · filtros sobre contenido tipado",
@@ -296,12 +296,12 @@ export const travelBlogCaseStudy: CaseStudy = {
         width: 1576,
         height: 1248,
         alt: {
-          es: "Vista rápida de Londres con duración recomendada, mejor temporada y un plan inicial",
-          en: "London quick view with a recommended stay, best season, and an initial plan",
+          es: "Guía de Londres con la estancia recomendada, la mejor época y el acceso al planificador",
+          en: "London guide with the suggested stay, best season and a link to the itinerary planner",
         },
         caption: {
-          es: "Vista rápida · contexto antes de planificar",
-          en: "Quick view · context before planning",
+          es: "Guía de Londres · preparar el itinerario",
+          en: "London guide · plan an itinerary",
         },
       },
     },
@@ -325,8 +325,8 @@ export const travelBlogCaseStudy: CaseStudy = {
         width: 1589,
         height: 1258,
         alt: {
-          es: "Portada editorial de Travel Journal con artículos de planificación y presupuesto",
-          en: "Travel Journal editorial page with planning and budget articles",
+          es: "Portada del blog con el paseo por los torii de Kioto como lectura destacada",
+          en: "Journal with the walk through Kyoto’s torii gates as the featured story",
         },
         caption: {
           es: "Revista · contenido prerenderizado",
