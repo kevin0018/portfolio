@@ -134,7 +134,11 @@ body:not(.ats) .project h3 { margin-top: 0; }
 @media print {
   body:not(.ats) main { print-color-adjust: exact; }
   body:not(.ats) header { padding: 1.4rem 2rem; grid-template-columns: 1fr 9rem; }
-  body:not(.ats) .columns > div { padding: 1.4rem; }
+  body:not(.ats) .columns { grid-template-columns: 1.9fr 1fr; }
+  body:not(.ats) .columns > div { padding: 1.15rem; }
+  body:not(.ats) .profile { padding: .85rem 1.5rem; }
+  body:not(.ats) .project { margin-top: .5rem; padding-top: .5rem; }
+  body:not(.ats) .project img { width: 24%; }
   .project { break-inside: avoid; }
 }
 
