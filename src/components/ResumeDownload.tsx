@@ -25,9 +25,9 @@ export function ResumeDownload({ language }: { language: Language }) {
       </button>
       <dialog ref={dialog} className="resume-dialog" aria-labelledby="resume-heading">
         <h2 id="resume-heading">{spanish ? "Elige tu versión del CV" : "Choose a résumé format"}</h2>
-        <p>{spanish ? "Ambos PDF están en español." : "Both PDFs are in Spanish."}</p>
+        <p>{spanish ? "Ambos PDF están en español." : "Both PDFs are in English."}</p>
         {formats.map(({ suffix, title, detail }) => (
-          <a key={suffix} download href={`${import.meta.env.BASE_URL}cv/Kevin-Hernandez-Deras-CV-${suffix}.pdf`}
+          <a key={suffix} download href={`${import.meta.env.BASE_URL}cv/Kevin-Hernandez-Deras-CV-${suffix}${spanish ? "" : "-EN"}.pdf`}
             onClick={() => dialog.current?.close()}>
             <strong>{title}</strong><span>{detail}</span>
           </a>
