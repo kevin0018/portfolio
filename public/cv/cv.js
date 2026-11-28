@@ -8,6 +8,8 @@ try {
   const draft = JSON.parse(localStorage.getItem(storageKey)) || {};
   if (draft.job === "Full Stack Developer · Inmatic") delete draft.job;
   if (draft.react === "Participo en la migración a React. He refactorizado dos vistas e implementado el modo oscuro.") delete draft.react;
+  if (draft.delivery === "Desarrollé cuatro proyectos desde cero aplicando CQRS, DDD y desarrollo guiado por pruebas.") delete draft.delivery;
+  if (draft.sage === "Desarrollé una extensión en C# para Sage 50 que automatiza la sincronización bidireccional de datos.") delete draft.sage;
   for (const field of fields) {
     const value = draft[field.dataset.field];
     if (typeof value === "string") field.textContent = value;
