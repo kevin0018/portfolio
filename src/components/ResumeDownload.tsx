@@ -7,8 +7,8 @@ export function ResumeDownload({ language }: { language: Language }) {
   const formats = [
     {
       suffix: "ATS",
-      title: spanish ? "CV esencial (ATS)" : "ATS-friendly CV",
-      detail: spanish ? "Una columna de texto para portales de empleo." : "A single text column for job applications.",
+      title: spanish ? "CV para ATS" : "ATS-friendly CV",
+      detail: spanish ? "Texto en una columna para importar los datos del CV." : "Single-column text for importing candidate details.",
     },
     {
       suffix: "Visual",
@@ -24,8 +24,8 @@ export function ResumeDownload({ language }: { language: Language }) {
         {spanish ? "Descargar CV" : "Download CV"}
       </button>
       <dialog ref={dialog} className="resume-dialog" aria-labelledby="resume-heading">
-        <h2 id="resume-heading">{spanish ? "Elige tu versión del CV" : "Choose a CV format"}</h2>
-        <p>{spanish ? "Ambos PDF están en español." : "Both PDFs are in English."}</p>
+        <h2 id="resume-heading">{spanish ? "CV de Kevin Hernández Deras" : "Kevin Hernández Deras’ CV"}</h2>
+        <p>{spanish ? "Descargar en PDF · Español" : "Download PDF · English"}</p>
         {formats.map(({ suffix, title, detail }) => (
           <a key={suffix} download href={`${import.meta.env.BASE_URL}cv/Kevin-Hernandez-Deras-CV-${suffix}${spanish ? "" : "-EN"}.pdf`}
             onClick={() => dialog.current?.close()}>
