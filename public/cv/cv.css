@@ -132,3 +132,17 @@ body:not(.ats) .project h3 { margin-top: 0; }
   body:not(.ats) .columns > div { padding: 1.4rem; }
   .project { break-inside: avoid; }
 }
+
+.contact a { color: inherit; }
+@media print {
+  main { line-height: 1.28; }
+  section { margin-bottom: .85rem; }
+  h2 { margin-bottom: .4rem; }
+  h3 { margin-top: .65rem; }
+  ul { margin-block: .5rem; }
+  .ats .contact { display: flex; }
+  .ats section { margin-bottom: .6rem; }
+  .ats h2 { padding-bottom: .15rem; }
+  .ats p { margin: .12rem 0 .2rem; }
+  .ats li { margin-bottom: .18rem; }
+}
