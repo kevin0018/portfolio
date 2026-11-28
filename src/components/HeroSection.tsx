@@ -1,5 +1,5 @@
 import { useRef, type PointerEvent } from "react";
-import type { Language } from "../data/caseStudies";
+import { travelScreenshots, type Language } from "../data/caseStudies";
 
 const asset = (name: string) => `${import.meta.env.BASE_URL}assets/images/${name}`;
 
@@ -12,7 +12,7 @@ function SketchArrow({ className = "" }: { className?: string }) {
 function BrowserPreview({ project, image, alt }: { project: string; image: string; alt: string }) {
   return <div className="desk-browser">
     <div className="desk-browser__bar" aria-hidden="true"><i /><i /><i /></div>
-    <img src={asset(image)} alt={alt} fetchPriority={project === "wikiLoL" ? "high" : "auto"} draggable={false} />
+    <img src={image} alt={alt} fetchPriority={project === "wikiLoL" ? "high" : "auto"} draggable={false} />
   </div>;
 }
 
@@ -44,11 +44,11 @@ export function HeroSection({ language, paused = false }: { language: Language; 
         </a>
       </div>
       <a className="desk-window desk-window--wiki" href="#wikilol" aria-label={es ? "Explorar wikiLoL" : "Explore wikiLoL"}>
-        <BrowserPreview project="wikiLoL" image={`wikilol/01-search-${language}.jpg`} alt={es ? "Portada de wikiLoL con el buscador de jugadores y la clasificación del servidor" : "wikiLoL homepage with player search and the server leaderboard"} />
+        <BrowserPreview project="wikiLoL" image={asset(`wikilol/01-search-${language}.jpg`)} alt={es ? "Portada de wikiLoL con el buscador de jugadores y la clasificación del servidor" : "wikiLoL homepage with player search and the server leaderboard"} />
       </a>
       <div className="desk-note desk-note--wiki" aria-hidden="true"><span>wikiLoL</span><svg className="desk-sketch-arrow" viewBox="0 0 100 100" fill="none"><path d="M76 12C90 54 58 65 15 73M31 57 15 73l22 8" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg></div>
       <a className="desk-window desk-window--travel" href="#blog-de-viajes" aria-label={es ? "Explorar Blog de Viajes" : "Explore Blog de Viajes"}>
-        <BrowserPreview project="Blog de Viajes" image="blog-de-viajes-preview.jpg" alt={es ? "Blog de Viajes: descubre destinos y crea itinerarios compartibles" : "Blog de Viajes: discover destinations and create shareable itineraries"} />
+        <BrowserPreview project="Blog de Viajes" image={travelScreenshots.cover[language]} alt={es ? "Blog de Viajes: descubre destinos y crea itinerarios compartibles" : "Blog de Viajes: discover destinations and create shareable itineraries"} />
       </a>
       <div className="desk-note desk-note--travel" aria-hidden="true"><span>Blog de<br />Viajes</span><SketchArrow /></div>
       <svg className="desk-star" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 0C60 28 70 43 100 55 70 66 60 82 50 110 40 82 30 66 0 55 30 43 40 28 50 0Z" /></svg>

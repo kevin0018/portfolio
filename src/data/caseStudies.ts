@@ -17,6 +17,14 @@ export function huellasScreenshots(name: string, extension = "jpg"): LocalizedTe
   return { en: `${folder}/${name}-en.${extension}`, es: `${folder}/${name}-es.${extension}` };
 }
 
+const travelImageRoot = `${import.meta.env.BASE_URL}assets/images/`;
+export const travelScreenshots = {
+  cover: { es: `${travelImageRoot}blog-de-viajes-preview.jpg`, en: `${travelImageRoot}blog-de-viajes-preview-en.jpg` },
+  destinations: { es: `${travelImageRoot}blog-de-viajes/destinations.png`, en: `${travelImageRoot}blog-de-viajes/destinations-en.png` },
+  guide: { es: `${travelImageRoot}blog-de-viajes/destination-preview.png`, en: `${travelImageRoot}blog-de-viajes/destination-preview-en.png` },
+  journal: { es: `${travelImageRoot}blog-de-viajes/journal.png`, en: `${travelImageRoot}blog-de-viajes/journal-en.png` },
+} satisfies Record<string, LocalizedText>;
+
 export type CaseStudyStep = {
   id: string;
   label: LocalizedText;
@@ -205,7 +213,7 @@ export const travelBlogCaseStudy: CaseStudy = {
     es: "Un blog estático convertido en producto: 18 destinos filtrables, guías tipadas y un itinerario persistente y compartible que no necesita cuenta ni backend.",
     en: "A static blog turned into a product: 18 filterable destinations, typed guides, and a persistent, shareable itinerary with no account or backend required.",
   },
-  image: `${import.meta.env.BASE_URL}assets/images/blog-de-viajes-preview.jpg`,
+  image: travelScreenshots.cover,
   imageAlt: {
     es: "Portada actual de Blog de Viajes con Barcelona como destino destacado",
     en: "Current Blog de Viajes home page with Barcelona as the featured destination",
@@ -234,7 +242,7 @@ export const travelBlogCaseStudy: CaseStudy = {
         en: "Composable filters · dynamic routes · purposeful empty states.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/blog-de-viajes-preview.jpg`,
+        src: travelScreenshots.cover,
         width: 1440,
         height: 900,
         alt: {
@@ -263,7 +271,7 @@ export const travelBlogCaseStudy: CaseStudy = {
         en: "Public types · canonical URLs · JSON-LD · synchronized sitemap.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/blog-de-viajes/destinations.png`,
+        src: travelScreenshots.destinations,
         width: 1574,
         height: 1262,
         alt: {
@@ -292,7 +300,7 @@ export const travelBlogCaseStudy: CaseStudy = {
         en: "Pure utilities kept separate from Vue and browser storage.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/blog-de-viajes/destination-preview.png`,
+        src: travelScreenshots.guide,
         width: 1576,
         height: 1248,
         alt: {
@@ -321,7 +329,7 @@ export const travelBlogCaseStudy: CaseStudy = {
         en: "Static generation · Sharp · Vitest · Playwright · GitHub Actions.",
       },
       media: {
-        src: `${import.meta.env.BASE_URL}assets/images/blog-de-viajes/journal.png`,
+        src: travelScreenshots.journal,
         width: 1589,
         height: 1258,
         alt: {

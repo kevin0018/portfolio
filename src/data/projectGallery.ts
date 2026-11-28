@@ -1,4 +1,4 @@
-import { huellasScreenshots, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
+import { travelScreenshots, huellasScreenshots, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
 
 type GalleryView = {
   title: Record<Language, string>;
@@ -55,9 +55,9 @@ export const projectGallery: Record<string, GalleryView[]> = {
     },
   ],
   "blog-de-viajes": [
-    {title: {es: "Encontrar destino", en: "Find a destination"}, description: {es: "Combina duración, temporada, presupuesto y estilo para explorar 18 destinos y elegir por dónde empezar.", en: "Combine duration, season, budget, and travel style to explore 18 destinations and decide where to start."}, alt: {es: "Explorador de destinos con filtros", en: "Destination explorer with filters"}, image: asset("blog-de-viajes/destinations.png")},
-    {title: {es: "Preparar el viaje", en: "Prepare your trip"}, description: {es: "Consulta la duración recomendada y la mejor temporada antes de crear una ruta de uno, tres o cinco días. El itinerario se guarda en el navegador y se puede compartir.", en: "Check the recommended stay and best season before building a one, three, or five-day route. Your itinerary stays in the browser and can be shared."}, alt: {es: "Guía de Londres con acceso al planificador", en: "London city guide with an itinerary planner link"}, image: asset("blog-de-viajes/destination-preview.png")},
-    {title: {es: "Leer las guías", en: "Read the guides"}, description: {es: "Artículos de planificación y presupuesto acompañan los destinos para pasar de la inspiración a un viaje preparado.", en: "Planning and budget articles accompany the destinations to help turn inspiration into a prepared trip."}, alt: {es: "Revista de viajes con artículos y guías", en: "Travel journal with articles and guides"}, image: asset("blog-de-viajes/journal.png")},
+    {title: {es: "Encontrar destino", en: "Find a destination"}, description: {es: "Combina duración, temporada, presupuesto y estilo para explorar 18 destinos y elegir por dónde empezar.", en: "Combine duration, season, budget, and travel style to explore 18 destinations and decide where to start."}, alt: {es: "Explorador de destinos con filtros", en: "Destination explorer with filters"}, image: travelScreenshots.destinations},
+    {title: {es: "Preparar el viaje", en: "Prepare your trip"}, description: {es: "Consulta la duración recomendada y la mejor temporada antes de crear una ruta de uno, tres o cinco días. El itinerario se guarda en el navegador y se puede compartir.", en: "Check the recommended stay and best season before building a one, three, or five-day route. Your itinerary stays in the browser and can be shared."}, alt: {es: "Guía de Londres con acceso al planificador", en: "London city guide with an itinerary planner link"}, image: travelScreenshots.guide},
+    {title: {es: "Leer las guías", en: "Read the guides"}, description: {es: "Artículos de planificación y presupuesto acompañan los destinos para pasar de la inspiración a un viaje preparado.", en: "Planning and budget articles accompany the destinations to help turn inspiration into a prepared trip."}, alt: {es: "Revista de viajes con artículos y guías", en: "Travel journal with articles and guides"}, image: travelScreenshots.journal},
   ],
   huellas: [
     {
