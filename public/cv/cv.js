@@ -6,6 +6,7 @@ const storageKey = "portfolio.cv.draft.v1";
 
 try {
   const draft = JSON.parse(localStorage.getItem(storageKey)) || {};
+  if (draft.job === "Full Stack Developer · Inmatic") delete draft.job;
   for (const field of fields) {
     const value = draft[field.dataset.field];
     if (typeof value === "string") field.textContent = value;
