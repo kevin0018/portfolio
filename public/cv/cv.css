@@ -1,7 +1,10 @@
 :root {
   font-family: "Inter", system-ui, sans-serif;
-  color: #202020;
-  background: #ededed;
+  --petrol: #12495a;
+  --seafoam: #d8eee8;
+  --copper: #974728;
+  color: #253a40;
+  background: #e9efed;
   line-height: 1.48;
 }
 * { box-sizing: border-box; }
@@ -18,7 +21,7 @@ button, select {
   background: white;
   cursor: pointer;
 }
-#print { background: #222; color: white; }
+#print { background: var(--petrol); color: white; }
 main {
   background: white;
   padding: clamp(1.5rem, 6vw, 4rem);
@@ -54,16 +57,16 @@ li { margin-bottom: .4rem; }
 .ats .contact { display: block; }
 /* The visual edition pairs the portfolio portrait with project contact sheets. */
 .portrait, .project img { display: none; }
-body:not(.ats) main { padding: 0; --ink: #202020; --panel: #f3f3f3; }
+body:not(.ats) main { padding: 0; }
 body:not(.ats) header {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 29%;
   align-items: center;
   gap: .4rem 2rem;
   background: white;
-  color: var(--ink);
+  color: var(--petrol);
   border: 0;
-  border-bottom: 2px solid var(--ink);
+  border-bottom: 2px solid #d59a76;
   margin: 0;
   padding: clamp(1.6rem, 5vw, 3rem);
 }
@@ -74,18 +77,19 @@ body:not(.ats) header {
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 50% 50% 1.2rem 1.2rem;
-  border: 1px solid #ccc;
+  border: 2px solid white;
+  box-shadow: .28rem .28rem 0 var(--seafoam);
 }
-body:not(.ats) .portrait, body:not(.ats) .project img { display: block; filter: grayscale(1); }
+body:not(.ats) .portrait, body:not(.ats) .project img { display: block; }
 body:not(.ats) h1 { font: 750 clamp(2.8rem, 6vw, 4.5rem)/.98 system-ui, sans-serif; }
-body:not(.ats) .role { color: #444; font: italic 1.55rem/1.2 Georgia, serif; }
+body:not(.ats) .role { color: var(--copper); font: italic 1.55rem/1.2 Georgia, serif; }
 body:not(.ats) .contact { font-size: .88rem; }
-body:not(.ats) .profile { background: var(--panel); margin: 0; padding: 1.25rem 2rem; }
-body:not(.ats) h2 { border: none; color: var(--ink); font: 600 1.45rem/1.1 Georgia, serif; }
+body:not(.ats) .profile { background: var(--seafoam); margin: 0; padding: 1.25rem 2rem; }
+body:not(.ats) h2 { border: none; color: var(--petrol); font: 600 1.45rem/1.1 Georgia, serif; }
 body:not(.ats) .profile h2 { font: 700 .85rem/1.2 system-ui, sans-serif; margin-bottom: .3rem; }
 body:not(.ats) .columns { gap: 0; grid-template-columns: 1.65fr 1fr; }
 body:not(.ats) .columns > div { padding: 2rem; }
-body:not(.ats) .columns > div:last-child { background: #f8f8f8; }
+body:not(.ats) .columns > div:last-child { background: #f2f7f5; }
 body:not(.ats) .columns section:last-child { margin-bottom: 0; }
 body:not(.ats) .project {
   display: flow-root;
