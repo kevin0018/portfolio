@@ -7,12 +7,12 @@ export function ResumeDownload({ language }: { language: Language }) {
   const formats = [
     {
       suffix: "ATS",
-      title: spanish ? "CV esencial (ATS)" : "Essential résumé (ATS)",
+      title: spanish ? "CV esencial (ATS)" : "ATS-friendly CV",
       detail: spanish ? "Una columna de texto para portales de empleo." : "A single text column for job applications.",
     },
     {
       suffix: "Visual",
-      title: spanish ? "CV visual" : "Visual résumé",
+      title: spanish ? "CV visual" : "Visual CV",
       detail: spanish ? "Con fotografía y capturas de proyectos." : "Includes a portrait and project screenshots.",
     },
   ];
@@ -21,10 +21,10 @@ export function ResumeDownload({ language }: { language: Language }) {
     <>
       <button className="resume-trigger" type="button" aria-haspopup="dialog"
         onClick={() => dialog.current?.showModal()}>
-        {spanish ? "Descargar CV" : "Download résumé"}
+        {spanish ? "Descargar CV" : "Download CV"}
       </button>
       <dialog ref={dialog} className="resume-dialog" aria-labelledby="resume-heading">
-        <h2 id="resume-heading">{spanish ? "Elige tu versión del CV" : "Choose a résumé format"}</h2>
+        <h2 id="resume-heading">{spanish ? "Elige tu versión del CV" : "Choose a CV format"}</h2>
         <p>{spanish ? "Ambos PDF están en español." : "Both PDFs are in English."}</p>
         {formats.map(({ suffix, title, detail }) => (
           <a key={suffix} download href={`${import.meta.env.BASE_URL}cv/Kevin-Hernandez-Deras-CV-${suffix}${spanish ? "" : "-EN"}.pdf`}
