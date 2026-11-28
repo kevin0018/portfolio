@@ -1,0 +1,70 @@
+:root {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #21213a;
+  background: #eae9f1;
+  line-height: 1.48;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+nav, main, #status { width: min(54rem, 94%); margin-inline: auto; }
+nav, .tools { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
+nav { justify-content: space-between; padding-block: 1.2rem; }
+button, select {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #b6b5c7;
+  border-radius: .45rem;
+  padding: .42rem .7rem;
+  background: white;
+  cursor: pointer;
+}
+#print { background: #322958; color: white; }
+main {
+  background: white;
+  padding: clamp(1.5rem, 6vw, 4rem);
+  margin-bottom: 3rem;
+  box-shadow: 0 .4rem 2rem #33314d12;
+  overflow-wrap: anywhere;
+}
+header {
+  background: #e5ddff;
+  border-left: .5rem solid #574697;
+  padding: 1.8rem;
+  margin-bottom: 1.6rem;
+}
+h1 { font: 500 clamp(2.5rem, 6vw, 4.4rem)/1.05 Georgia, serif; letter-spacing: -.045em; margin: 0; }
+.role { font-size: 1.25rem; margin: .5rem 0 1rem; }
+.contact { display: flex; flex-wrap: wrap; gap: .15rem 1rem; font-size: .92rem; }
+.columns { display: grid; grid-template-columns: 1.45fr 1fr; gap: 2.25rem; }
+h2 { color: #4c3c85; font-size: 1rem; padding-bottom: .35rem; border-bottom: 1px solid #c7bfdc; margin: 0 0 .7rem; }
+h3 { font-size: 1rem; line-height: 1.3; margin: 1rem 0 .15rem; }
+p { margin: .25rem 0 .55rem; }
+section { margin-bottom: 1.55rem; }
+.meta { color: #535061; font-size: .9em; }
+ul { padding-left: 1.15rem; }
+li { margin-bottom: .4rem; }
+[contenteditable="plaintext-only"] { outline: 1px dashed #7562ac; white-space: pre-wrap; }
+:focus-visible { outline: 3px solid #6450aa; outline-offset: 2px; }
+#status:empty { display: none; }
+.ats main { font-family: Arial, sans-serif; color: black; }
+.ats header { background: transparent; border: 0; padding: 0; }
+.ats h1 { font: bold 2rem/1.2 Arial, sans-serif; letter-spacing: normal; }
+.ats h2, .ats .meta { color: black; }
+.ats .columns, .ats .contact span { display: block; }
+.ats .contact { display: block; }
+@media (max-width: 620px) {
+  .columns { display: block; }
+  nav { align-items: start; flex-direction: column; }
+  header { padding: 1rem; }
+}
+@page { size: A4; margin: 13mm; }
+@media print {
+  :root { background: white; font-size: 10.5pt; }
+  main { width: auto; margin: 0; padding: 0; box-shadow: none; }
+  nav, #status { display: none; }
+  header { print-color-adjust: exact; }
+  .columns { display: grid; }
+  h2, h3 { break-after: avoid; }
+  li, p { break-inside: avoid; }
+  [contenteditable] { outline: none; }
+}

@@ -115,7 +115,7 @@ function App() {
               LinkedIn
             </a>
             <a
-              href={`${import.meta.env.BASE_URL}assets/files/CV_Kevin_Hernandez_Deras.pdf`}
+              href={`${import.meta.env.BASE_URL}cv/index.html`}
               target="_blank"
               rel="noreferrer"
             >

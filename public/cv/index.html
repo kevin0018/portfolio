@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Hernández Deras · Currículum</title>
+  <link rel="stylesheet" href="cv.css">
+  <script src="cv.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Herramientas del currículum">
+    <strong>Mi currículum</strong>
+    <div class="tools">
+      <label>Formato <select id="format"><option value="visual">Visual</option><option value="ats">ATS</option></select></label>
+      <button id="edit" aria-pressed="false">Editar texto</button>
+      <button id="print">Imprimir / PDF</button>
+    </div>
+  </nav>
+  <p id="status" role="status"></p>
+  <main>
+    <header>
+      <h1 data-field="name">Kevin Hernández Deras</h1>
+      <p class="role" data-field="role">Desarrollador Full Stack</p>
+      <div class="contact">
+        <span data-field="city">Barcelona</span>
+        <span data-field="email">akevin.2215@gmail.com</span>
+        <span data-field="github">github.com/kevin0018</span>
+        <span data-field="linkedin">linkedin.com/in/kevin-hernandez-deras</span>
+      </div>
+    </header>
+    <section class="profile">
+      <h2>Perfil profesional</h2>
+      <p data-field="summary">Desarrollo aplicaciones que conectan el trabajo de los equipos contables con sus datos. Trabajo desde la lógica de negocio en Django hasta las interfaces en Vue.js, con especial atención a las integraciones entre sistemas.</p>
+    </section>
+    <div class="columns">
+      <div>
+        <section>
+          <h2>Experiencia profesional</h2>
+          <h3 data-field="job">Full Stack Developer · Inmatic</h3>
+          <p class="meta" data-field="period">Julio 2024 – actualidad · Barcelona</p>
+          <ul>
+            <li data-field="backend">Desarrollo APIs REST y lógica de negocio con Python, Django y Django REST Framework.</li>
+            <li data-field="frontend">Creo componentes reutilizables en Vue.js y TypeScript para tablas de datos y ventanas de diálogo.</li>
+            <li data-field="integration">Integro plataformas mediante APIs y XML para procesar facturas y sincronizar datos en C#.</li>
+            <li data-field="quality">Optimizo consultas en PostgreSQL y cubro la lógica de negocio con pruebas unitarias.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Proyectos</h2>
+          <h3 data-field="project-one">wikiLoL</h3>
+          <p data-field="wiki">Aplicación web para consultar partidas de League of Legends y comparar el rendimiento de dos jugadores por región.</p>
+          <h3 data-field="project-two">Huellas</h3>
+          <p data-field="huellas">Aplicación para organizar citas, registrar cuidados y consultar la cartilla de salud de una mascota.</p>
+        </section>
+      </div>
+      <div>
+        <section>
+          <h2>Formación</h2>
+          <h3 data-field="degree">Grado en Ingeniería Informática</h3>
+          <p data-field="university">Universitat Oberta de Catalunya</p>
+          <p class="meta" data-field="degree-period">Febrero 2026 – actualidad</p>
+          <h3 data-field="diploma">CFGS Desarrollo de Aplicaciones Web</h3>
+          <p data-field="college">Institut Escola del Treball</p>
+          <p class="meta" data-field="diploma-period">Noviembre 2022 – junio 2024</p>
+        </section>
+        <section>
+          <h2>Competencias técnicas</h2>
+          <p data-field="skills">Python, Django, Django REST Framework, Vue.js, TypeScript, C#, PostgreSQL, Git.</p>
+          <p data-field="methods">Pruebas unitarias, TDD, diseño guiado por el dominio (DDD) y arquitectura hexagonal.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
