@@ -1,2 +1,5 @@
 minimumReleaseAge: 1440
 minimumReleaseAgeStrict: true
+
+overrides:
+  "eslint>cross-spawn": 7.1.2
