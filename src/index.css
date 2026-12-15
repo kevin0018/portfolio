@@ -3,5 +3,6 @@
 @import "./portfolio.css";
 @import "./workbench.css";
 @import "./projects.css";
+@import "./experience.css";
 @import "./theme.css";
 @custom-variant dark (&:where(.dark, .dark *));

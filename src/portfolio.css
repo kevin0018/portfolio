@@ -61,31 +61,10 @@ button:active, .solid-link:active, .outline-link:active { transform: scale(.97);
 .project-feature__copy .project-feature__stack { margin-top: 1.3rem; font-size: .8125rem; }
 .project-feature__copy .text-link { margin-top: 1.2rem; }
 .project-feature__ambient { position: absolute; inset: 15% 5%; z-index: -1; background: var(--scene-secondary); opacity: .035; filter: blur(65px); border-radius: 50%; }
-/* Experience and education share the atmosphere, with their own composition. */
-.experience-section { padding-block: var(--section-gap); background: var(--surface); position: relative; }
-.experience-overview { display: grid; grid-template-columns: 1fr 1.6fr; gap: 5rem; margin-top: 4rem; }
-.experience-overview dl { margin: 0; display: grid; gap: 1.6rem; align-content: start; }
-.experience-overview dl > div { display: grid; grid-template-columns: 7rem 1fr; gap: 1.5rem; }
-.experience-overview dt { color: var(--muted); font-size: .9rem; }
-.experience-overview dd { margin: 0; }
-.experience-overview dl > div:first-child dd { font-size: 2rem; line-height: 1; color: var(--accent); letter-spacing: -.04em; }
-.experience-statement h3 { font-size: 1.6rem; letter-spacing: -.03em; font-weight: 500; margin-bottom: 1rem; }
-.experience-statement p { color: var(--muted); line-height: 1.75; margin-top: 1rem; max-width: 42rem; }
-.practice { display: grid; grid-template-columns: 1fr 1.6fr; gap: 5rem; margin-top: 5rem; align-items: start; }
-.practice__visual { position: relative; max-width: 23rem; padding: 2rem; background: linear-gradient(145deg,#a475ff1c,#ffbe640c); border-radius: .4rem; }
-.practice__visual img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .2rem; filter: grayscale(1); }
-.practice__visual > p { margin-top: 1.4rem; color: var(--muted); font-size: .9rem; }
-.practice__list > h3 { font-size: 1.6rem; font-weight: 500; letter-spacing: -.03em; margin-bottom: 1.2rem; }
-.practice-item { border-bottom: 1px solid var(--edge); }
-.practice-item > button { display: flex; justify-content: space-between; align-items: center; width: 100%; background: transparent; border: 0; text-align: left; padding: 1.3rem 0; font-size: clamp(1.1rem, 1.7vw, 1.5rem); }
-.practice-item > button span { font-size: 1.3rem; color: var(--muted); }
-.practice-item--active > button { color: var(--accent); }
-.practice-item > button { transition: color .35s ease; }
 .practice-item__body, .case-decision__body { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .6s cubic-bezier(.4, 0, .2, 1), opacity .4s ease; }
-.practice-item--active .practice-item__body, .case-decision--open .case-decision__body { grid-template-rows: 1fr; opacity: 1; }
+.practice-item > button[aria-expanded="true"] + .practice-item__body, .case-decision--open .case-decision__body { grid-template-rows: 1fr; opacity: 1; }
 .practice-item__content, .case-decision__content { min-height: 0; overflow: hidden; }
-.practice-item__body p { padding-bottom: 1.6rem; color: var(--muted); line-height: 1.7; max-width: 40rem; }
-.education-section { margin-top: var(--section-gap); }
+.education-section { padding-block: var(--section-gap); background: var(--surface); }
 .education-records { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 3.5rem; }
 .education-records article { padding: 2rem 0; border-top: 1px solid var(--edge); }
 .education-records h3 { font-size: clamp(1.4rem, 2.3vw, 2.2rem); font-weight: 500; letter-spacing: -.04em; margin: 1rem 0 .75rem; }
@@ -156,7 +135,7 @@ button:active, .solid-link:active, .outline-link:active { transform: scale(.97);
 @keyframes case-enter { from { opacity: 0; transform: translateY(20px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @media(max-width:1100px) {
   .masthead { gap: 1.5rem; } .masthead nav { gap: 1.5rem; }
-  .experience-overview, .practice, .certification-line { gap: 3rem; grid-template-columns: 1fr 1.4fr; }
+  .certification-line { gap: 3rem; grid-template-columns: 1fr 1.4fr; }
 }
 @media(max-width:800px) {
   .masthead { height: 5rem; gap: 1rem; }
@@ -172,13 +151,6 @@ button:active, .solid-link:active, .outline-link:active { transform: scale(.97);
   .project-feature__copy .project-feature__stack { margin-top: 1rem; }
   .project-feature__copy .text-link { margin-top: .75rem; }
   .selected-projects__list { gap: 4.5rem; }
-  .experience-overview { grid-template-columns: 1fr; gap: 2.5rem; margin-top: 3rem; }
-  .experience-overview dl { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-  .experience-overview dl > div { display: block; }
-  .experience-overview dd { margin-top: .5rem; }
-  .experience-overview dl > div:first-child { grid-column: 1/-1; }
-  .practice { grid-template-columns: 1fr 1.5fr; gap: 2rem; margin-top: 3rem; }
-  .practice__visual { padding: 1rem; }
   .education-records { gap: 2rem; }
   .certification-line { grid-template-columns: 1fr; gap: 1.5rem; }
   .case-intro { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -197,9 +169,6 @@ button:active, .solid-link:active, .outline-link:active { transform: scale(.97);
   .project-feature__copy h3 { font-size: 2.2rem; }
   .project-feature__copy .project-feature__descriptor { font-size: .8125rem; }
   .project-feature__copy .project-feature__stack { font-size: .8125rem; }
-  .practice { grid-template-columns: 1fr; }
-  .practice__visual { max-width: 14rem; } .practice__visual > p { margin-top: .75rem; font-size: .8125rem; }
-  .practice__list > h3 { font-size: 1.5rem; }
   .education-records { grid-template-columns: 1fr; gap: 1rem; margin-top: 2rem; }
   .education-records h3 { font-size: 1.8rem; }
   .contact-sheet h2 { font-size: clamp(2rem,8.8vw,3rem); }

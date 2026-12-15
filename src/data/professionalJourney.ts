@@ -17,39 +17,35 @@ export type EducationItem = {
 export const currentExperience = {
   role: "Full Stack Developer",
   company: "Inmatic",
-  period: {es: "Julio 2024 — actualidad", en: "July 2024 — present"},
+  period: {es: "Julio de 2024 — actualidad", en: "July 2024 — present"},
   location: {es: "Barcelona · Presencial", en: "Barcelona · On-site"},
-  introduction: {
-    es: "Desarrollo producto de principio a fin: desde la lógica de negocio y las APIs hasta las interfaces, las integraciones entre sistemas y el tratamiento de datos.",
-    en: "I build products end to end: from business logic and APIs to interfaces, system integrations, and data processing.",
-  },
   responsibilities: [
     {
-      area: {es: "Backend y dominio", en: "Backend and domain"},
+      area: {es: "De un PDF a datos estructurados", en: "From PDFs to structured data"},
       detail: {
-        es: "Lógica de negocio y APIs REST con Python, Django y Django REST Framework, aplicando CQRS, DDD y arquitectura hexagonal cuando el contexto lo requiere.",
-        en: "Business logic and REST APIs with Python, Django, and Django REST Framework, applying CQRS, DDD, and hexagonal architecture when the context calls for them.",
+        es: "Integré modelos de visión para leer albaranes en PDF y convertir su contenido en datos que la aplicación puede procesar. Añadí límites de procesamiento y un indicador para que el usuario pueda seguir el progreso de la extracción.",
+        en: "I used vision models to extract structured fields from delivery notes in PDF format. I also added processing limits and progress indicators so users could follow each task as it ran.",
       },
     },
     {
-      area: {es: "Frontend de producto", en: "Product frontend"},
+      area: {es: "Interfaces de revisión y aprobación", en: "Review and approval interfaces"},
       detail: {
-        es: "Desarrollo y refactorización de interfaces con Vue.js y TypeScript, incluyendo componentes reutilizables como tablas de datos y modales.",
-        en: "Development and refactoring of interfaces with Vue.js and TypeScript, including reusable components such as data tables and modals.",
+        es: "Creé tablas y cuadros de diálogo reutilizables con Vue y TypeScript. Junto con mi equipo, incorporé componentes de React en las pantallas de revisión y aprobación de documentos como parte de una migración gradual.",
+        en: "I built reusable tables and dialogs with Vue and TypeScript. I also helped my team gradually adopt React by integrating components into the screens people use to review and approve documents.",
       },
     },
     {
-      area: {es: "Integraciones y datos", en: "Integrations and data"},
+      area: {es: "Validación de datos y reglas de negocio", en: "Data validation and business rules"},
       detail: {
-        es: "Conexión entre plataformas mediante APIs y XML, procesamiento de facturas, sincronización bidireccional en C# y módulos de reporting y exportación a Excel.",
-        en: "Connecting platforms through APIs and XML, invoice processing, bidirectional synchronization in C#, and reporting and Excel export modules.",
+        es: "Implementé un paso de revisión para que los usuarios puedan elegir y validar los datos antes de enviar una operación al ERP. Al corregir el cálculo del IVA, preparé migraciones reversibles y añadí pruebas de regresión para cubrir los casos afectados.",
+        en: "I built a review step so users could select and validate data before posting transactions to an ERP. When I corrected a VAT calculation, I wrote reversible migrations and added regression tests for the affected cases.",
       },
     },
     {
-      area: {es: "Calidad y persistencia", en: "Quality and persistence"},
+      area: {es: "Sincronización entre plataformas", en: "Keeping systems in sync"},
       detail: {
-        es: "TDD, pruebas unitarias, modelado de datos y optimización de consultas con PostgreSQL para mantener el software comprensible y sostenible.",
-        en: "TDD, unit testing, data modelling, and PostgreSQL query optimization to keep the software understandable and sustainable.",
+        es: "Desarrollé integraciones mediante APIs y XML y programé en C# la sincronización de datos en ambos sentidos. También creé informes y exportaciones a Excel para que los usuarios pudieran analizar esos datos fuera de la aplicación.",
+        en: "I connected applications through APIs and XML and developed two-way data synchronisation in C#. I also worked on reports and Excel exports so users could analyse their data outside the application.",
       },
     },
   ] satisfies Responsibility[],
