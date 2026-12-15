@@ -18,7 +18,7 @@ export const currentExperience = {
   role: "Full Stack Developer",
   company: "Inmatic",
   period: {es: "Julio de 2024 — actualidad", en: "July 2024 — present"},
-  location: {es: "Barcelona · Presencial", en: "Barcelona · On-site"},
+  location: {es: "Barcelona · Híbrido", en: "Barcelona · Hybrid"},
   responsibilities: [
     {
       area: {es: "De un PDF a datos estructurados", en: "From PDFs to structured data"},
