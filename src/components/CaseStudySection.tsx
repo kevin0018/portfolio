@@ -167,7 +167,13 @@ export function CaseStudyDialog({
                 <div className="case-decision__body" id={panelId} aria-hidden={!open} inert={!open}>
                   <div className="case-decision__content">
                     <p>{step.body[language]}</p>
-                    <p className="case-evidence">{step.evidence[language]}</p>
+                    <p className="case-evidence">
+                      {step.evidenceUrl ? (
+                        <a href={step.evidenceUrl} target="_blank" rel="noreferrer">
+                          {step.evidence[language]} <span aria-hidden="true">↗</span>
+                        </a>
+                      ) : step.evidence[language]}
+                    </p>
                   </div>
                 </div>
               </div>;

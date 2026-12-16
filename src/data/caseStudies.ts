@@ -31,6 +31,7 @@ export type CaseStudyStep = {
   title: LocalizedText;
   body: LocalizedText;
   evidence: LocalizedText;
+  evidenceUrl?: string;
   media?: {
     src: ImageSource;
     width: number;
@@ -429,9 +430,13 @@ export const pokeShopCaseStudy: CaseStudy = {
     {
       id: "persistent-cart",
       label: {es: "Estado", en: "State"},
-      title: {es: "Un carrito que sobrevive a los errores de red", en: "A cart that survives network errors"},
-      body: {es: "El carrito conserva sus entradas en el navegador y actualiza los precios desde la API. Los filtros viven en la URL; los cambios provisionales se aplican o descartan explícitamente y las consultas obsoletas se cancelan.", en: "The cart preserves its entries in the browser and refreshes prices from the API. Filters live in the URL; provisional changes are explicitly applied or discarded, and stale requests are cancelled."},
-      evidence: {es: "Pinia · URL compartible · recuperación de estado", en: "Pinia · shareable URL · state recovery"},
+      title: {es: "Dos intentos, una sola compra", en: "Two attempts, one purchase"},
+      body: {
+        es: "El jugador gasta 690 de sus 1.000 créditos ficticios. El servidor procesa la compra, pero el navegador pierde la respuesta. Cuando el jugador recarga la página y vuelve a confirmar, el carrito reutiliza el identificador de la compra. El servidor la reconoce y el saldo se mantiene en 310 créditos.",
+        en: "The player spends 690 of their 1,000 in-game credits. The server processes the purchase, but the browser never receives the response. When the player reloads the page and tries again, the cart reuses the same purchase ID. The server recognizes it and the balance stays at 310 credits.",
+      },
+      evidence: {es: "Ver la prueba de reintento en Playwright", en: "View the Playwright retry test"},
+      evidenceUrl: "https://github.com/kevin0018/PokeShop/blob/671297f0c346925a0cc3a5b56a5553c750d43c16/frontend/e2e/adventure.spec.ts#L105-L132",
     },
     {
       id: "battle-events",
