@@ -38,7 +38,11 @@ export function HeroSection({ language, paused = false }: { language: Language; 
       </div>
       <div className="desk-intro">
         <h1 id="hero-heading" data-reveal>{es ? <>De la API<br />a la <span>interfaz.</span></> : <>From API<br />to <span>interface.</span></>}</h1>
-        <p data-reveal data-delay="100">{es ? "Diseño cómo se conectan los datos, la lógica y lo que ves en pantalla." : "I design how data and application logic come together on screen."}</p>
+        <p data-reveal data-delay="100">
+          {es
+            ? "Automatizo la validación y el envío de facturas al ERP con Python y Django."
+            : "I use Python and Django to validate invoices and send them to ERP systems."}
+        </p>
         <a className="desk-case-link" href="#wikilol" data-reveal data-delay="150">
           {es ? "Cómo hice wikiLoL" : "How I built wikiLoL"} <span aria-hidden="true">↗</span>
         </a>
