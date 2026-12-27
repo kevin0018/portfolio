@@ -5,9 +5,14 @@ type GalleryView = {
   description: Record<Language, string>;
   alt: Record<Language, string>;
   image: ImageSource;
-  video?: string;
+  video?: string | Record<Language, string>;
 };
 const asset = (path: string) => `${import.meta.env.BASE_URL}assets/images/${path}`;
+
+function pokeShopVideo(clip: "02-centro" | "03-pc" | "04-combate") {
+  const path = `${import.meta.env.BASE_URL}assets/videos/pokeshop/${clip}`;
+  return { es: `${path}-es.mp4`, en: `${path}-en.mp4` };
+}
 
 export const projectGallery: Record<string, GalleryView[]> = {
   wikilol: [
@@ -104,9 +109,10 @@ export const projectGallery: Record<string, GalleryView[]> = {
     },
     {
       title: { es: "Demo", en: "Demo" },
-      description: { es: "Consulta la cartilla de Pluma, una de las ocho mascotas de Vera en la demo local con datos ficticios.", en: "Explore Pluma’s health book, one of Vera’s eight pets in the local demo with fictional records." },
+      description: { es: "Recorre las cartillas de Vera, el plan preventivo de Pluma y el chat con voluntarios en esta demo local con datos ficticios.", en: "This Spanish-language recording follows Vera’s pet records, Pluma’s care plan and the volunteer chat in a local demo with fictional data." },
       alt: { es: "Cartilla de Pluma con datos ficticios de demostración", en: "Pluma’s health book with fictional demo records" },
       image: huellasScreenshots("health-book", "png"),
+      video: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour-es.mp4`,
     },
   ],
   pokeshop: [
@@ -140,18 +146,21 @@ export const projectGallery: Record<string, GalleryView[]> = {
       description: {"es": "El Centro Pokémon muestra al entrenador y su equipo en la aventura.", "en": "The Pokémon Center shows the trainer and their adventure team."},
       alt: {"es": "Centro Pokémon", "en": "Pokémon Center"},
       image: pokeShopScreenshots("team"),
+      video: pokeShopVideo("02-centro"),
     },
     {
       title: {"es": "Caja del PC", "en": "PC storage"},
       description: {"es": "La caja del PC muestra la colección y permite organizar el equipo.", "en": "PC storage shows the collection and lets the trainer manage their team."},
       alt: {"es": "Caja del PC", "en": "PC storage"},
       image: pokeShopScreenshots("pc"),
+      video: pokeShopVideo("03-pc"),
     },
     {
       title: {"es": "Combate de gimnasio", "en": "Gym battle"},
       description: {"es": "La pantalla de combate muestra los Pokémon, sus estados y las acciones disponibles.", "en": "The battle screen shows the Pokémon, their status, and the available actions."},
       alt: {"es": "Combate de gimnasio", "en": "Gym battle"},
       image: pokeShopScreenshots("battle"),
+      video: pokeShopVideo("04-combate"),
     },
   ],
 };

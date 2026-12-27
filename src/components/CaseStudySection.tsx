@@ -14,10 +14,12 @@ export function CaseStudyDialog({
   const dialog = useRef<HTMLDialogElement>(null);
   const scrollPosition = useRef(0);
   const [expanded, setExpanded] = useState(false);
+  const [failedVideo, setFailedVideo] = useState<string>();
   const [selected, setSelected] = useState(0);
   const [openDecisions, setOpenDecisions] = useState<string[]>([]);
   const gallery = projectGallery[project.slug] ?? [];
   const view = gallery[selected];
+  const galleryVideo = typeof view?.video === "string" ? view.video : view?.video?.[language];
   const galleryImage = view ? imageForLanguage(view.image, language) : undefined;
 
   useEffect(() => {
@@ -111,7 +113,7 @@ export function CaseStudyDialog({
                 <button
                   type="button"
                   key={item.title.en}
-                  onClick={() => setSelected(index)}
+                  onClick={() => { setFailedVideo(undefined); setSelected(index); }}
                   aria-pressed={selected === index}
                 >
                   {item.title[language]}
@@ -120,8 +122,9 @@ export function CaseStudyDialog({
             </div>
             <div className="case-gallery__frame">
               <div className="case-gallery__chrome" aria-hidden="true"><span className="case-window-dots"><i /><i /><i /></span></div>
-              {view.video ? (
-                <video key={view.video} className="case-gallery__video" src={minimized ? undefined : view.video}
+              {galleryVideo && failedVideo !== galleryVideo ? (
+                <video key={galleryVideo} className="case-gallery__video" src={minimized ? undefined : galleryVideo}
+                  onError={() => { if (!minimized) setFailedVideo(galleryVideo); }}
                   poster={galleryImage} controls playsInline muted preload="metadata"
                   autoPlay={!minimized && !window.matchMedia("(prefers-reduced-motion: reduce)").matches}
                   aria-label={view.title[language]} />
