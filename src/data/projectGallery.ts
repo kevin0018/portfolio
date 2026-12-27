@@ -63,25 +63,25 @@ export const projectGallery: Record<string, GalleryView[]> = {
     {
       title: { es: "Agenda de cuidados", en: "Care agenda" },
       description: { es: "Reúne las mascotas, los avisos activos y los siguientes cuidados. Desde aquí puedes consultar las citas y abrir cada perfil.", en: "Pets, active reminders, and upcoming care come together in one view. Open appointments or each pet’s profile from here." },
-      alt: { es: "Mis cartillas de Juan con los avisos activos y las fichas de sus mascotas", en: "Juan’s health books showing active reminders and his pets’ profiles" },
+      alt: { es: "Agenda de Vera con los próximos cuidados y las cartillas de sus ocho mascotas", en: "Vera’s care agenda with upcoming reminders and eight pet profiles" },
       image: huellasScreenshots("care-agenda"),
     },
     {
       title: { es: "Cartilla y documentos", en: "Records and documents" },
       description: { es: "Consulta el historial, adjunta documentos privados y elige qué incluir en un resumen descargable o en un enlace temporal.", en: "Read the history, attach private documents, and choose what goes in a downloadable summary or a temporary link." },
-      alt: { es: "Historial de Rocky y opciones para descargar o compartir el resumen", en: "Rocky’s health history and options to download or share the summary" },
+      alt: { es: "Historial de Pluma con visitas, vacunas y la opción de compartir la cartilla", en: "Pluma’s health record with visits, vaccinations and a sharing option" },
       image: huellasScreenshots("health-record"),
     },
     {
       title: { es: "Plan preventivo", en: "Preventive plan" },
       description: { es: "Distingue lo vencido, lo próximo y lo que está al día. Cada cuidado registrado actualiza el plan.", en: "See what is overdue, upcoming, or up to date. Each recorded care event updates the plan." },
-      alt: { es: "Plan preventivo de Rocky con filtros por estado", en: "Rocky’s preventive plan with status filters" },
+      alt: { es: "Plan preventivo de Pluma con filtros por estado", en: "Pluma’s preventive plan with status filters" },
       image: huellasScreenshots("preventive-plan"),
     },
     {
       title: { es: "Citas", en: "Appointments" },
       description: { es: "Consulta las visitas programadas para cada mascota y conserva el historial de citas.", en: "Check upcoming visits for each pet and keep a record of past appointments." },
-      alt: { es: "Citas programadas para las mascotas de Juan", en: "Scheduled appointments for Juan’s pets" },
+      alt: { es: "Citas programadas para las mascotas de Vera", en: "Scheduled appointments for Vera’s pets" },
       image: huellasScreenshots("appointments"),
     },
     {
@@ -105,7 +105,7 @@ export const projectGallery: Record<string, GalleryView[]> = {
     {
       title: { es: "Recorrido con Juan", en: "Walkthrough with Juan" },
       description: { es: "Recorre la interfaz actual: las mascotas del login, la agenda de Juan, la cartilla de Rocky, el plan preventivo y las citas.", en: "Explore the current interface: the sign-in pets, Juan’s agenda, Rocky’s health book, the preventive plan, and appointments." },
-      alt: { es: "Vídeo de la interfaz actual de Huellas con la cuenta de pruebas de Juan", en: "Video of the current Huellas interface using Juan’s demo account" },
+      alt: { es: "Vídeo de una versión anterior de Huellas con la cuenta de pruebas de Juan", en: "Video of an earlier Huellas version using Juan’s demo account" },
       image: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour.png`,
       video: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour.mp4`,
     },
