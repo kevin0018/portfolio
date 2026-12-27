@@ -104,8 +104,8 @@ export const projectGallery: Record<string, GalleryView[]> = {
     },
     {
       title: { es: "Demo", en: "Demo" },
-      description: { es: "Vista actual de la demostración local de Huellas con las mascotas y los datos ficticios de Vera.", en: "Current local Huellas demo with Vera’s pets and fictional records." },
-      alt: { es: "Captura de la demostración actual de Huellas", en: "Screenshot of the current Huellas demo" },
+      description: { es: "Consulta la cartilla de Pluma, una de las ocho mascotas de Vera en la demo local con datos ficticios.", en: "Explore Pluma’s health book, one of Vera’s eight pets in the local demo with fictional records." },
+      alt: { es: "Cartilla de Pluma con datos ficticios de demostración", en: "Pluma’s health book with fictional demo records" },
       image: huellasScreenshots("health-book", "png"),
     },
   ],
