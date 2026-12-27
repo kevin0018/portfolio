@@ -1,13 +1,13 @@
 # Huellas captures
 
-Screenshots of Huellas at commit `18cb48f`, from a running local frontend and API
-using Juan’s seeded demo account for the signed-in views. The English and Spanish
+Screenshots of Huellas at commit `8aca75b`, from a running local frontend and API
+using Vera’s fictional demo account for the signed-in views. The English and Spanish
 gallery captures and the compact Spanish home cover come from
 `Huellas/docs/portfolio`. The full health book covers come from
 `Huellas/docs/huellas-preview.png` and `Huellas/docs/huellas-preview-es.png`.
 The preventive catalog retains its stored Spanish procedure names.
 
-The current walkthrough and its poster are in `assets/videos/huellas/`. They
+The historical walkthrough using Juan’s demo account and its poster remain archived in `assets/videos/huellas/`. They
 come from `Huellas/docs/media/huellas-tour.mp4` and
 `Huellas/docs/huellas-tour-preview.png`.
 
