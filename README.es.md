@@ -157,7 +157,7 @@ respaldado ni patrocinado por Riot Games.
 
 Huellas es un proyecto con Adriana Elias, Aroa Granja y Fernanda Montalvan. Mi
 aportación abarca arquitectura, pruebas, backend y modernización posterior. El
-diseño y branding originales son de Aroa. El [caso de Huellas](https://kevin0018.github.io/portfolio/#huellas) incluye las capturas y un recorrido por la interfaz actual con la cuenta de pruebas de Juan.
+diseño y branding originales son de Aroa. El [caso de Huellas](https://kevin0018.github.io/portfolio/#huellas) incluye capturas de la interfaz actual con los datos ficticios de demostración de Vera.
 
 PokeShop es una demo educativa independiente con precios y stock ficticios,
 sin pagos ni pedidos reales. Los nombres e ilustraciones de Pokémon pertenecen

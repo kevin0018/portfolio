@@ -103,11 +103,10 @@ export const projectGallery: Record<string, GalleryView[]> = {
       image: huellasScreenshots("register"),
     },
     {
-      title: { es: "Recorrido con Juan", en: "Walkthrough with Juan" },
-      description: { es: "Recorre la interfaz actual: las mascotas del login, la agenda de Juan, la cartilla de Rocky, el plan preventivo y las citas.", en: "Explore the current interface: the sign-in pets, Juan’s agenda, Rocky’s health book, the preventive plan, and appointments." },
-      alt: { es: "Vídeo de una versión anterior de Huellas con la cuenta de pruebas de Juan", en: "Video of an earlier Huellas version using Juan’s demo account" },
-      image: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour.png`,
-      video: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour.mp4`,
+      title: { es: "Demo", en: "Demo" },
+      description: { es: "Consulta la cartilla de Pluma, una de las ocho mascotas de Vera en la demo local con datos ficticios.", en: "Explore Pluma’s health book, one of Vera’s eight pets in the local demo with fictional records." },
+      alt: { es: "Cartilla de Pluma con datos ficticios de demostración", en: "Pluma’s health book with fictional demo records" },
+      image: huellasScreenshots("health-book", "png"),
     },
   ],
   pokeshop: [
@@ -138,24 +137,21 @@ export const projectGallery: Record<string, GalleryView[]> = {
     },
     {
       title: {"es": "Centro Pokémon", "en": "Pokémon Center"},
-      description: {"es": "El entrenador cruza la puerta al iniciar sesión.", "en": "The trainer steps through the door after signing in."},
+      description: {"es": "El Centro Pokémon muestra al entrenador y su equipo en la aventura.", "en": "The Pokémon Center shows the trainer and their adventure team."},
       alt: {"es": "Centro Pokémon", "en": "Pokémon Center"},
       image: pokeShopScreenshots("team"),
-      video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/02-centro.mp4`,
     },
     {
       title: {"es": "Caja del PC", "en": "PC storage"},
-      description: {"es": "El entrenador camina hasta el PC y abre su caja.", "en": "The trainer walks to the PC and opens Pokémon storage."},
+      description: {"es": "La caja del PC muestra la colección y permite organizar el equipo.", "en": "PC storage shows the collection and lets the trainer manage their team."},
       alt: {"es": "Caja del PC", "en": "PC storage"},
       image: pokeShopScreenshots("pc"),
-      video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/03-pc.mp4`,
     },
     {
       title: {"es": "Combate de gimnasio", "en": "Gym battle"},
-      description: {"es": "De la entrada al gimnasio al primer Látigo Cepa.", "en": "From the gym entrance to the first Vine Whip."},
+      description: {"es": "La pantalla de combate muestra los Pokémon, sus estados y las acciones disponibles.", "en": "The battle screen shows the Pokémon, their status, and the available actions."},
       alt: {"es": "Combate de gimnasio", "en": "Gym battle"},
       image: pokeShopScreenshots("battle"),
-      video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/04-combate.mp4`,
     },
   ],
 };
