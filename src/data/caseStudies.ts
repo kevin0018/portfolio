@@ -72,8 +72,8 @@ export const wikiLolCaseStudy: CaseStudy = {
   },
   image: wikiLolScreenshots("06-player-profile"),
   imageAlt: {
-    es: "Perfil de Kaori con clasificación e historial de partidas en wikiLoL",
-    en: "Kaori’s ranked profile and match history in wikiLoL",
+    es: "Perfil de ejemplo de Alpha en EUW con su rango e historial de partidas",
+    en: "Alpha’s sample EUW profile with rank and match history",
   },
   demoUrl: "https://wiki-lol-k.vercel.app/",
   repositoryUrl: "https://github.com/kevin0018/wikiLoL",
@@ -100,8 +100,8 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("01-search"),
-        width: 1280,
-        height: 1510,
+        width: 1440,
+        height: 1516,
         alt: {
           es: "Portada de wikiLoL con el formulario de búsqueda por Riot ID y región",
           en: "wikiLoL home page with the Riot ID and region search form",
@@ -129,8 +129,8 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("02-champion-archive"),
-        width: 1280,
-        height: 1200,
+        width: 1440,
+        height: 1288,
         alt: {
           es: "Archivo de campeones de wikiLoL con búsqueda, filtros por rol y fichas resumidas",
           en: "wikiLoL champion archive with search, role filters, and summary dossiers",
@@ -158,11 +158,11 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("03-champion-detail"),
-        width: 1280,
-        height: 1250,
+        width: 1440,
+        height: 840,
         alt: {
-          es: "Ficha de Ekko en wikiLoL con lore, roles y una galería de aspectos",
-          en: "Ekko dossier in wikiLoL with lore, roles, and a skin gallery",
+          es: "Panorámica de Ekko con su biografía y sus aspectos",
+          en: "Ekko’s panoramic gallery with his biography and skins",
         },
         caption: {
           es: "Ficha · lore, roles y galería",
@@ -187,11 +187,11 @@ export const wikiLolCaseStudy: CaseStudy = {
       },
       media: {
         src: wikiLolScreenshots("04-player-compare"),
-        width: 1280,
-        height: 1020,
+        width: 1440,
+        height: 1200,
         alt: {
-          es: "Comparación de dos perfiles de League of Legends con rango, puntos y rendimiento",
-          en: "Comparison of two League of Legends profiles with rank, league points, and performance",
+          es: "Comparación de las últimas 20 partidas de Alpha en EUW y Bravo en KR",
+          en: "Last 20 matches for Alpha on EUW and Bravo on KR",
         },
         caption: {
           es: "Comparar · dos perfiles en una URL",
