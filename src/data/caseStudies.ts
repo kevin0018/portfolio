@@ -367,7 +367,6 @@ export const huellasCaseStudy: CaseStudy = {
   image: huellasScreenshots("health-book", "png"),
   imageAlt: {es: "Cartilla de salud de Huellas con datos ficticios de demostración", en: "Huellas health book with fictional demonstration data"},
   demoUrl: "https://huellas-frontend.vercel.app/",
-  videoUrl: `${import.meta.env.BASE_URL}assets/videos/huellas/huellas-tour.mp4`,
   repositoryUrl: "https://github.com/kevin0018/Huellas",
   stack: ["React 19", "TypeScript", "Express", "Prisma", "MySQL", "Redis", "Playwright"],
   traceLabels: {es: ["Historial", "Prevención", "Privacidad"], en: ["Records", "Prevention", "Privacy"]},
