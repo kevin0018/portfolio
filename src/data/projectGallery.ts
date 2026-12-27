@@ -1,4 +1,4 @@
-import { travelScreenshots, huellasScreenshots, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
+import { travelScreenshots, pokeShopScreenshots, huellasScreenshots, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
 
 type GalleryView = {
   title: Record<Language, string>;
@@ -13,20 +13,20 @@ export const projectGallery: Record<string, GalleryView[]> = {
   wikilol: [
     {
       title: { es: "Perfil e historial", en: "Profile and match history" },
-      description: { es: "El perfil de Kaori muestra su rango, sus campeones más jugados y las partidas recientes con objetos y multibajas.", en: "Kaori’s profile shows their rank, most-played champions, and recent matches with items and multikills." },
-      alt: { es: "Perfil Challenger de Kaori e historial de partidas", en: "Kaori’s Challenger profile and match history" },
+      description: { es: "El perfil de ejemplo de Alpha reúne sus últimas partidas, sus campeones más jugados y sus resultados por rol.", en: "Alpha’s sample profile shows recent matches, most-played champions and results by role." },
+      alt: { es: "Perfil de Alpha en EUW con rango Platino III e historial de partidas", en: "Alpha’s Platinum III profile and match history on EUW" },
       image: wikiLolScreenshots("06-player-profile"),
     },
     {
       title: { es: "Buscar jugadores", en: "Find players" },
       description: { es: "Introduce un Riot ID y una región para consultar el perfil, los rangos y las maestrías de un jugador.", en: "Enter a Riot ID and region to look up a player’s profile, ranks, and champion masteries." },
-      alt: { es: "Búsqueda de jugadores en wikiLoL", en: "wikiLoL player search" },
+      alt: { es: "Búsqueda por Riot ID y clasificación de ejemplo de EUW", en: "Riot ID search and sample EUW leaderboard" },
       image: wikiLolScreenshots("01-search"),
     },
     {
       title: { es: "Comparar perfiles", en: "Compare profiles" },
-      description: { es: "Compara el rango, el rendimiento y las maestrías de Faker y Chovy en el servidor coreano.", en: "Compare Faker and Chovy’s ranks, performance, and champion masteries on the Korean server." },
-      alt: { es: "Comparativa de Faker y Chovy en el servidor coreano", en: "Faker and Chovy compared on the Korean server" },
+      description: { es: "Compara las últimas 20 partidas de dos jugadores ficticios de regiones distintas.", en: "Compare the last 20 matches of two fictional players from different regions." },
+      alt: { es: "Rendimiento de Alpha en EUW y Bravo en KR", en: "Performance comparison of Alpha on EUW and Bravo on KR" },
       image: wikiLolScreenshots("04-player-compare"),
     },
     {
@@ -37,7 +37,7 @@ export const projectGallery: Record<string, GalleryView[]> = {
     },
     {
       title: { es: "Ficha de campeón", en: "Champion dossier" },
-      description: { es: "La ficha de Ekko reúne su historia, sus roles y una galería de aspectos.", en: "Ekko’s dossier brings together his lore, roles, and skin gallery." },
+      description: { es: "La ficha de Ekko combina su biografía con una galería panorámica de aspectos.", en: "Ekko’s page pairs his biography with a panoramic skin gallery." },
       alt: { es: "Ficha y galería de aspectos de Ekko", en: "Ekko’s champion dossier and skin gallery" },
       image: wikiLolScreenshots("03-champion-detail"),
     },
@@ -119,10 +119,10 @@ export const projectGallery: Record<string, GalleryView[]> = {
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/01-inicio.mp4`,
     },
     {
-      title: { es: "Guía de campo", en: "Field guide" },
-      description: { es: "Bosque, Costa y Cueva filtran la guía por hábitat. La búsqueda por nombre o número se combina con el hábitat seleccionado.", en: "Forest, Coast and Cave filter the guide by habitat. Search by name or Pokédex number within the selected habitat." },
-      alt: { es: "Guía de campo con tres hábitats ilustrados y tarjetas con medidas y precios.", en: "Field guide with three illustrated habitats and Pokémon cards showing measurements and prices." },
-      image: { es: asset("pokeshop/catalog.png"), en: asset("pokeshop/catalog-en.jpg") },
+      title: { es: "Atlas Pokémon", en: "Pokémon Atlas" },
+      description: { es: "En esta demo local puedes buscar por nombre o número y comparar los tipos y precios de cada Pokémon.", en: "In this local demo, search by name or number and compare Pokémon types and prices." },
+      alt: { es: "Atlas abierto en las fichas de Bulbasaur, Ivysaur y Venusaur", en: "Atlas open to the entries for Bulbasaur, Ivysaur and Venusaur" },
+      image: pokeShopScreenshots("catalog"),
     },
     {
       title: { es: "Ficha Pokémon", en: "Pokémon profile" },
@@ -140,21 +140,21 @@ export const projectGallery: Record<string, GalleryView[]> = {
       title: {"es": "Centro Pokémon", "en": "Pokémon Center"},
       description: {"es": "El entrenador cruza la puerta al iniciar sesión.", "en": "The trainer steps through the door after signing in."},
       alt: {"es": "Centro Pokémon", "en": "Pokémon Center"},
-      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/02-centro.jpg`,
+      image: pokeShopScreenshots("team"),
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/02-centro.mp4`,
     },
     {
       title: {"es": "Caja del PC", "en": "PC storage"},
       description: {"es": "El entrenador camina hasta el PC y abre su caja.", "en": "The trainer walks to the PC and opens Pokémon storage."},
       alt: {"es": "Caja del PC", "en": "PC storage"},
-      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/03-pc.jpg`,
+      image: pokeShopScreenshots("pc"),
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/03-pc.mp4`,
     },
     {
       title: {"es": "Combate de gimnasio", "en": "Gym battle"},
       description: {"es": "De la entrada al gimnasio al primer Látigo Cepa.", "en": "From the gym entrance to the first Vine Whip."},
       alt: {"es": "Combate de gimnasio", "en": "Gym battle"},
-      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/04-combate.jpg`,
+      image: pokeShopScreenshots("battle"),
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/04-combate.mp4`,
     },
   ],
