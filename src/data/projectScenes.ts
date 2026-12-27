@@ -1,6 +1,4 @@
-import { huellasScreenshots, wikiLolCaseStudy, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
-
-const asset = (path: string) => `${import.meta.env.BASE_URL}assets/${path}`;
+import { huellasScreenshots, pokeShopScreenshots, wikiLolCaseStudy, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
 
 type ProjectScene = {
   description: Record<Language, string>;
@@ -17,13 +15,10 @@ export const projectScenes: Record<string, ProjectScene> = {
   },
   pokeshop: {
     description: {
-      es: "Explora la guía de campo por hábitats, forma tu equipo en el Centro Pokémon y reta a los líderes de Kanto en combates por turnos.",
-      en: "Explore the field guide by habitat, build your team at the Pokémon Center and challenge Kanto’s Gym Leaders in turn-based battles.",
+      es: "Explora el Atlas Pokémon, forma tu equipo en el Centro Pokémon y reta a los líderes de Kanto en combates por turnos.",
+      en: "Explore the Pokémon Atlas, build your team at the Pokémon Center and challenge Kanto’s Gym Leaders in turn-based battles.",
     },
-    images: [
-      { es: asset("images/pokeshop/catalog.png"), en: asset("images/pokeshop/catalog-en.jpg") },
-      asset("videos/pokeshop/04-combate.jpg"),
-    ],
+    images: [pokeShopScreenshots("catalog"), pokeShopScreenshots("battle")],
   },
   wikilol: {
     description: {

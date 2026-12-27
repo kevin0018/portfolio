@@ -1,4 +1,4 @@
-import { travelScreenshots, huellasScreenshots, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
+import { travelScreenshots, pokeShopScreenshots, huellasScreenshots, wikiLolScreenshots, type ImageSource, type Language } from "./caseStudies";
 
 type GalleryView = {
   title: Record<Language, string>;
@@ -119,10 +119,10 @@ export const projectGallery: Record<string, GalleryView[]> = {
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/01-inicio.mp4`,
     },
     {
-      title: { es: "Guía de campo", en: "Field guide" },
-      description: { es: "Bosque, Costa y Cueva filtran la guía por hábitat. La búsqueda por nombre o número se combina con el hábitat seleccionado.", en: "Forest, Coast and Cave filter the guide by habitat. Search by name or Pokédex number within the selected habitat." },
-      alt: { es: "Guía de campo con tres hábitats ilustrados y tarjetas con medidas y precios.", en: "Field guide with three illustrated habitats and Pokémon cards showing measurements and prices." },
-      image: { es: asset("pokeshop/catalog.png"), en: asset("pokeshop/catalog-en.jpg") },
+      title: { es: "Atlas Pokémon", en: "Pokémon Atlas" },
+      description: { es: "En esta demo local puedes buscar por nombre o número y comparar los tipos y precios de cada Pokémon.", en: "In this local demo, search by name or number and compare Pokémon types and prices." },
+      alt: { es: "Atlas abierto en las fichas de Bulbasaur, Ivysaur y Venusaur", en: "Atlas open to the entries for Bulbasaur, Ivysaur and Venusaur" },
+      image: pokeShopScreenshots("catalog"),
     },
     {
       title: { es: "Ficha Pokémon", en: "Pokémon profile" },
@@ -140,21 +140,21 @@ export const projectGallery: Record<string, GalleryView[]> = {
       title: {"es": "Centro Pokémon", "en": "Pokémon Center"},
       description: {"es": "El entrenador cruza la puerta al iniciar sesión.", "en": "The trainer steps through the door after signing in."},
       alt: {"es": "Centro Pokémon", "en": "Pokémon Center"},
-      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/02-centro.jpg`,
+      image: pokeShopScreenshots("team"),
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/02-centro.mp4`,
     },
     {
       title: {"es": "Caja del PC", "en": "PC storage"},
       description: {"es": "El entrenador camina hasta el PC y abre su caja.", "en": "The trainer walks to the PC and opens Pokémon storage."},
       alt: {"es": "Caja del PC", "en": "PC storage"},
-      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/03-pc.jpg`,
+      image: pokeShopScreenshots("pc"),
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/03-pc.mp4`,
     },
     {
       title: {"es": "Combate de gimnasio", "en": "Gym battle"},
       description: {"es": "De la entrada al gimnasio al primer Látigo Cepa.", "en": "From the gym entrance to the first Vine Whip."},
       alt: {"es": "Combate de gimnasio", "en": "Gym battle"},
-      image: `${import.meta.env.BASE_URL}assets/videos/pokeshop/04-combate.jpg`,
+      image: pokeShopScreenshots("battle"),
       video: `${import.meta.env.BASE_URL}assets/videos/pokeshop/04-combate.mp4`,
     },
   ],

@@ -12,6 +12,11 @@ export function wikiLolScreenshots(name: string): LocalizedText {
   return { en: `${folder}/${name}-en.jpg`, es: `${folder}/${name}-es.jpg` };
 }
 
+export function pokeShopScreenshots(name: "catalog" | "team" | "pc" | "battle"): LocalizedText {
+  const folder = `${import.meta.env.BASE_URL}assets/images/pokeshop`;
+  return { en: `${folder}/${name}-en.jpg`, es: `${folder}/${name}-es.jpg` };
+}
+
 export function huellasScreenshots(name: string, extension = "jpg"): LocalizedText {
   const folder = `${import.meta.env.BASE_URL}assets/images/huellas`;
   return { en: `${folder}/${name}-en.${extension}`, es: `${folder}/${name}-es.${extension}` };
@@ -406,8 +411,8 @@ export const pokeShopCaseStudy: CaseStudy = {
   name: "PokéShop",
   descriptor: {es: "Teletienda Pokémon · Aventura en Kanto", en: "Pokémon shopping channel · Kanto adventure"},
   summary: {
-    es: "Charizard abre la teletienda y la guía de campo permite buscar por hábitat y recorrer las familias evolutivas. En el modo aventura, con acceso por invitación, compras con créditos ficticios, preparas tu equipo en el PC y retas a seis líderes de Kanto.",
-    en: "Charizard opens the shopping channel, and the field guide lets you search by habitat and explore evolution families. In the invite-only adventure mode, you spend fictional credits, build your team at the PC and challenge six Gym Leaders across Kanto.",
+    es: "Charizard abre la teletienda y el atlas permite buscar por nombre o número y recorrer las familias evolutivas. En el modo aventura, con acceso por invitación, compras con créditos ficticios, preparas tu equipo en el PC y retas a seis líderes de Kanto.",
+    en: "Charizard opens the shopping channel, and the atlas lets you search by name or number and explore evolution families. In the invite-only adventure mode, you spend fictional credits, build your team at the PC and challenge six Gym Leaders across Kanto.",
   },
   contribution: {
     es: "Demo educativa independiente, sin pagos ni pedidos reales. Los nombres y las ilustraciones de Pokémon pertenecen a sus titulares; el catálogo utiliza datos de PokéAPI. Sin afiliación oficial.",
